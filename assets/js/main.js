@@ -13,7 +13,7 @@
     "certs.title": "Sertifikat", "f.comp": "Kompetisi", "f.ws": "Workshop & Seminar", "f.vol": "Volunteer",
     "k.comp": "Kompetisi", "k.ws": "Workshop", "k.vol": "Volunteer",
     "d.ux": "Agu – Sep 2026", "d.cf": "Jul – Sep 2026", "d.h2": "10 Agu 2026", "d.h1": "27 Jul 2026",
-    "d.bs": "24 – 26 Okt 2025", "d.vw": "2 Agu 2026", "d.va": "12 Jul 2026",
+    "d.bs": "24 – 26 Okt 2025", "d.if": "Sep 2026", "d.tf": "Jul 2026", "d.vw": "2 Agu 2026", "d.va": "12 Jul 2026",
     "ct.vw": "Bermain bersama Opa & Oma Panti Wreda Griya Nugraha",
     "ct.va": "Melukis celengan bersama adik-adik Panti Asuhan Al-Husna",
     "cert.view": "Lihat sertifikat",
@@ -89,6 +89,18 @@
   }
   setTheme(document.documentElement.dataset.theme === "dark" ? "dark" : "light", false);
   toggle.addEventListener("click", () => setTheme(document.documentElement.dataset.theme === "dark" ? "light" : "dark", true));
+
+  /* ---------------- open at the top; in-page links scroll without leaving #section in the address ---------------- */
+  if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+  document.addEventListener("click", e => {
+    const a = e.target.closest('a[href^="#"]');
+    if (!a || a.classList.contains("skip") || e.defaultPrevented) return;
+    const target = a.getAttribute("href") === "#" ? document.body : document.querySelector(a.getAttribute("href"));
+    if (!target) return;
+    e.preventDefault();
+    target.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+    history.replaceState(null, "", location.pathname + location.search);
+  });
 
   /* ---------------- nav ---------------- */
   const nav = $("#nav");

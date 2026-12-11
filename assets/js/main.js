@@ -16,7 +16,7 @@
     "about.title": "Halo, saya Devina.",
     "about.p1": "Saya mahasiswi Computer Science semester 3 di BINUS University. Fokus utama saya adalah desain UI/UX, pemrograman C, struktur data, dan database.",
     "about.p2": "Saya sudah mendesain antarmuka aplikasi di Figma dari wireframe sampai prototipe, menulis program C dengan struct, linked list, hash table, heap, BST/AVL tree, Trie, dan algoritma sorting seperti merge sort, serta membangun database MySQL dengan tabel yang saling berelasi dan foreign key. Selain kuliah, saya bekerja sebagai Content Creator di BINUS.",
-    "s1.t": "C & Struktur Data", "s1.d": "Struct, pointer, rekursi, dan memori dinamis; sorting (bubble, selection, insertion, merge) dan searching (linear, binary); linked list, stack, queue, hash table, heap, serta tree mulai dari BST dan AVL sampai Red-Black dan Trie.",
+    "s1.t": "C & Struktur Data", "s1.d": "Dari struct, pointer, dan rekursi sampai sorting, searching, linked list, hash table, heap, dan balanced tree.",
     "s2.t": "Database", "s2.d": "Perancangan tabel relasional, foreign key, dan operasi CRUD dengan MySQL dan SQLite.",
     "s3.t": "Desain UI/UX", "s3.d": "Wireframe, prototipe Figma, dan studi kasus UX.",
     "s1.n": "2 proyek", "s2.n": "2 proyek", "s3.n": "3 proyek",

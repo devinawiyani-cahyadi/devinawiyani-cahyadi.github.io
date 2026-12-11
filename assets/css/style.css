@@ -3,7 +3,7 @@
    Baby blue and mocha, with a dark mode.
    ========================================================== */
 
-/* Baby blue & mocha. Light by default, espresso at night. */
+/* Baby blue & mocha. Light by default, midnight blue at night. */
 :root,
 [data-theme="light"] {
   --bg: #dbe8f3;
@@ -24,21 +24,21 @@
   color-scheme: light;
 }
 [data-theme="dark"] {
-  --bg: #1b1411;
-  --bg-2: #221915;
-  --surface: #2a1f1a;
-  --surface-2: #332620;
-  --text: #e3edf6;
-  --text-2: #aec2d4;
-  --line: rgb(168 200 226 / .15);
-  --accent: #c99a74;
-  --accent-2: #e2bd9c;
-  --tag: #a9cbe6;
-  --on-accent: #22160f;
-  --soft: rgb(168 200 226 / .1);
-  --glow: rgb(140 180 214 / .1);
-  --code-bg: #140f0c;
-  --shadow: 0 30px 60px -30px rgb(0 0 0 / .7);
+  --bg: #1f2b38;
+  --bg-2: #263445;
+  --surface: #2d3d4f;
+  --surface-2: #36485b;
+  --text: #f1f5f9;
+  --text-2: #bfcedb;
+  --line: rgb(200 222 240 / .18);
+  --accent: #e0b38c;
+  --accent-2: #f0cfb0;
+  --tag: #b5d6f0;
+  --on-accent: #2a1a10;
+  --soft: rgb(200 222 240 / .1);
+  --glow: rgb(150 195 235 / .2);
+  --code-bg: #17212c;
+  --shadow: 0 30px 60px -30px rgb(5 12 20 / .6);
   color-scheme: dark;
 }
 

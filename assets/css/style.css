@@ -351,7 +351,7 @@ h1, h2, h3, p, figure, pre { margin: 0; }
 .card:hover { transform: translateY(-4px); box-shadow: var(--shadow); border-color: color-mix(in srgb, var(--accent) 45%, transparent); }
 .card[hidden] { display: none; }
 .card--wide { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 0 .5rem; align-items: center; }
-.grid.is-filtered .card--wide { grid-column: auto; display: flex; }
+.grid.is-filtered .card--wide:not([hidden]) { grid-column: auto; display: flex; }
 
 .card__media {
   position: relative; display: block; width: 100%; padding: 0; border: 0;

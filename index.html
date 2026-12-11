@@ -1,280 +1,268 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Devina Wiyani Cahyadi · Portfolio</title>
-  <meta name="description" content="Devina Wiyani Cahyadi — Computer Science student at BINUS University and content creator. Projects in AI forecasting, web apps, databases and UX design." />
-  <meta property="og:title" content="Devina Wiyani Cahyadi · Portfolio" />
-  <meta property="og:description" content="Computer Science student at BINUS University and content creator. Selected projects in AI, web and UX." />
-  <meta property="og:image" content="assets/img/devina.jpg" />
-  <meta name="theme-color" content="#f5f0e8" />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23171512'/%3E%3Ctext x='50%25' y='58%25' text-anchor='middle' dominant-baseline='middle' font-family='Georgia,serif' font-style='italic' font-size='40' fill='%23f5f0e8'%3Ed%3C/text%3E%3C/svg%3E" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="assets/style.css" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Devina Wiyani Cahyadi · Portfolio</title>
+<meta name="description" content="Devina Wiyani Cahyadi, Computer Science student at BINUS University and content creator at BINUS. Web apps, interface design, and UX prototypes.">
+<meta property="og:title" content="Devina Wiyani Cahyadi · Portfolio">
+<meta property="og:description" content="Computer Science student at BINUS University and content creator at BINUS. Web apps, interface design, and UX prototypes.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/img/devina.webp">
+<meta name="theme-color" content="#141211">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=Hanken+Grotesk:ital,wght@0,400..700;1,400&family=JetBrains+Mono:wght@500&family=Permanent+Marker&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
-  <a class="skip" href="#projects">Skip to projects</a>
 
-  <header class="nav" id="top">
-    <a class="logo" href="#top" aria-label="Devina, back to top">devina<span>.</span></a>
-    <nav aria-label="Main">
-      <a href="#about">About</a>
-      <a href="#projects">Projects</a>
-      <a href="#education">Education</a>
-      <a href="#contact">Contact</a>
-    </nav>
-    <a class="btn btn-ink btn-sm" href="mailto:wiyanidevina@gmail.com">Say hello</a>
-  </header>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-out" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M10 8.8v6.4l5.2-3.2z" fill="currentColor"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="M8.5 7 3.5 12l5 5M15.5 7l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m4 7 8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M5 15V5a1 1 0 0 1 1-1h9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-ig" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor"/></symbol>
+    <symbol id="i-gh" viewBox="0 0 24 24"><path d="M9 19c-4 1.3-4-2-5.6-2.5M14.6 21v-3.4c0-1 .1-1.4-.5-2 2.8-.3 5.4-1.4 5.4-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1-.3-3.4 1.3a11.6 11.6 0 0 0-6 0C6.4 2.9 5.4 3.2 5.4 3.2a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.6c0 4.6 2.7 5.7 5.4 6-.6.6-.6 1.2-.5 2V21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="i-zoom" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m15.5 15.5 5 5M10.5 7.5v6M7.5 10.5h6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+  </defs>
+</svg>
 
-  <main>
-    <!-- HERO -->
-    <section class="hero" id="about">
-      <div class="hero-text reveal">
-        <p class="kicker"><span class="dot"></span>Computer Science · BINUS University</p>
-        <h1>Hi, I’m <em>Devina</em> —<br />I turn data &amp; ideas into things people enjoy using.</h1>
-        <p class="lead">
-          I’m <strong>Devina Wiyani Cahyadi</strong>, a third-semester Computer Science student at BINUS University and a
-          content creator at BINUS. I like the whole journey of a product: digging into the data, building the logic,
-          and shaping an interface that feels simple. From AI that forecasts how much stock a store needs, to a clinic
-          booking app and a marketplace for organic waste, I build with one question in mind —
-          <em>will a real person find this useful?</em>
-        </p>
-        <ul class="facts">
-          <li><span>Based in</span>Alam Sutera, Indonesia</li>
-          <li><span>Studying</span>Computer Science, BINUSIAN 2029</li>
-          <li><span>Also</span>Content Creator at BINUS</li>
-        </ul>
-        <div class="cta">
-          <a class="btn btn-accent" href="#projects">See my projects <span aria-hidden="true">↓</span></a>
-          <a class="btn btn-line" href="https://github.com/devinawiyani-cahyadi" target="_blank" rel="noopener">GitHub ↗</a>
+<a class="skip" href="#work" data-i18n="skip">Skip to work</a>
+
+<header class="nav" id="nav">
+  <a class="nav__mark" href="#top" aria-label="Devina Wiyani Cahyadi, back to top">Devina<span>W.C.</span></a>
+  <nav aria-label="Main">
+    <ul class="nav__links">
+      <li><a href="#work" data-i18n="nav.work">Work</a></li>
+      <li><a href="#about" data-i18n="nav.about">About</a></li>
+      <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="lang" role="group" aria-label="Language">
+    <button type="button" data-lang="en" aria-pressed="true">EN</button>
+    <button type="button" data-lang="id" aria-pressed="false">ID</button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ============ HERO: the studio ============ -->
+  <section class="hero" aria-labelledby="hero-name">
+    <div class="hero__light" aria-hidden="true"></div>
+
+    <div class="hero__text">
+      <h1 id="hero-name" class="hero__name">
+        <span class="hero__first">Devina</span>
+        <span class="hero__rest">Wiyani Cahyadi</span>
+      </h1>
+      <p class="hero__line" data-i18n="hero.line">I build web apps, design the screens people tap through, and make content at BINUS.</p>
+      <div class="hero__actions">
+        <a class="btn btn--light" href="#work"><span data-i18n="hero.cta">See the work</span><svg aria-hidden="true"><use href="#i-down"/></svg></a>
+        <a class="btn btn--ghost" href="mailto:wiyanidevina@gmail.com"><svg aria-hidden="true"><use href="#i-mail"/></svg><span data-i18n="hero.mail">Email me</span></a>
+      </div>
+    </div>
+
+    <figure class="hero__portrait">
+      <img src="assets/img/devina.webp" width="1200" height="1500" alt="Portrait of Devina in a white shirt against a dark studio backdrop" fetchpriority="high">
+      <figcaption class="hero__note" aria-hidden="true">
+        <span data-i18n="hero.note">that's me!</span>
+        <svg viewBox="0 0 120 70" class="hero__note-arrow"><path d="M110 8C92 30 70 44 22 52M22 52l14-14M22 52l17 9" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </figcaption>
+    </figure>
+
+    <p class="edgeprint hero__edge" aria-hidden="true">
+      <span>COMPUTER SCIENCE</span><span>▸</span><span>BINUS UNIVERSITY</span><span>▸</span><span>BINUSIAN 2029</span><span>▸</span><span>ALAM SUTERA</span>
+    </p>
+  </section>
+
+  <!-- ============ WORK: the contact sheet ============ -->
+  <section class="sheet" id="work" aria-labelledby="work-title" data-theme="paper">
+    <div class="wrap">
+      <div class="sheet__head">
+        <h2 id="work-title" class="h2" data-i18n="work.title">Selected work</h2>
+        <p class="sheet__intro" data-i18n="work.intro">Five projects, three frames each, printed straight from the live sites. Hover a frame to look closer, or tap it to enlarge.</p>
+      </div>
+
+      <!-- Project 1 -->
+      <article class="roll" aria-labelledby="p1">
+        <div class="strip" data-roll="FRESHRETAIL" data-start="1">
+          <button class="frame" type="button" data-full="assets/img/freshretail-1.webp"><img src="assets/img/freshretail-1.webp" width="1440" height="900" loading="lazy" alt="FreshRetail dashboard with sidebar menu, sales summary cards and alerts panel"><span class="frame__cap" data-i18n="p1.f1">Dashboard</span></button>
+          <button class="frame" type="button" data-full="assets/img/freshretail-2.webp"><img src="assets/img/freshretail-2.webp" width="1440" height="900" loading="lazy" alt="Line charts comparing actual sales with the model forecast over the test week"><span class="frame__cap" data-i18n="p1.f2">Forecast vs. actual, test week</span></button>
+          <button class="frame" type="button" data-full="assets/img/freshretail-3.webp"><img src="assets/img/freshretail-3.webp" width="1440" height="900" loading="lazy" alt="Chart simulating daily orders under four restocking policies"><span class="frame__cap" data-i18n="p1.f3">Restock policy simulation</span></button>
         </div>
-      </div>
-      <figure class="hero-photo reveal">
-        <div class="arch"><img src="assets/img/devina.jpg" alt="Portrait of Devina Wiyani Cahyadi" width="900" height="1170" /></div>
-        <figcaption class="badge"><span class="pulse"></span>Semester 3 · open to collaborate</figcaption>
-      </figure>
-    </section>
-
-    <section class="strip" aria-label="What I work on">
-      <div class="strip-track">
-        <span>AI &amp; forecasting</span><i>✦</i><span>Web apps</span><i>✦</i><span>Databases</span><i>✦</i><span>UI/UX design</span><i>✦</i><span>Content &amp; storytelling</span><i>✦</i>
-        <span>AI &amp; forecasting</span><i>✦</i><span>Web apps</span><i>✦</i><span>Databases</span><i>✦</i><span>UI/UX design</span><i>✦</i><span>Content &amp; storytelling</span><i>✦</i>
-      </div>
-    </section>
-
-    <!-- PROJECTS -->
-    <section class="projects" id="projects">
-      <div class="section-head reveal">
-        <p class="kicker">Selected work</p>
-        <h2>Five projects, <em>five different problems.</em></h2>
-      </div>
-
-      <!-- 01 FreshRetail -->
-      <article class="project reveal">
-        <div class="shot browser">
-          <div class="bar"><i></i><i></i><i></i><span>freshretail · smart inventory</span></div>
-          <img src="assets/img/freshretail.jpg" alt="FreshRetail dashboard showing daily sales chart, sales totals and stock alerts" loading="lazy" width="1440" height="900" />
-        </div>
-        <div class="info">
-          <p class="num">01 — AI · Forecasting</p>
-          <h3>FreshRetail</h3>
-          <p class="tagline">An AI app that predicts how much fresh stock a store should order.</p>
-          <p>
-            Fresh products spoil fast, so ordering too much wastes money and ordering too little loses sales.
-            FreshRetail learns from a store’s past sales and tells you, per product, how many units to restock for the
-            next days — complete with a safety-stock buffer.
-          </p>
-          <ul class="feat">
-            <li>Upload a sales CSV or input data manually, then get daily demand forecasts and a restock recommendation</li>
-            <li>Choose a service level (90/95/99%) to set the safety stock, with the full calculation shown</li>
-            <li>Sales-drop alerts, trend charts, and a private workspace per session</li>
-            <li>Benchmarked on FreshRetailNet-50K: the LightGBM + CatBoost ensemble reached a <strong>27.55% WAPE</strong>, better than the paper’s best model (29.02%)</li>
-            <li>Runs fully in the browser with Pyodide, so the live demo needs no server</li>
-          </ul>
-          <ul class="stack">
-            <li>Python</li><li>Flask</li><li>LightGBM</li><li>CatBoost</li><li>XGBoost</li><li>scikit-learn</li><li>pandas</li><li>SHAP</li><li>SQLite</li><li>Chart.js</li><li>Pyodide</li>
-          </ul>
-          <div class="links">
-            <a class="btn btn-ink btn-sm" href="https://devinawiyani-cahyadi.github.io/freshretail-app/" target="_blank" rel="noopener">Live demo ↗</a>
-            <a class="btn btn-line btn-sm" href="https://github.com/devinawiyani-cahyadi/freshretail-app" target="_blank" rel="noopener">GitHub</a>
-            <a class="btn btn-line btn-sm" href="https://youtu.be/6UGoad4a9ZU" target="_blank" rel="noopener">▶ Video</a>
+        <div class="roll__body">
+          <h3 id="p1" class="roll__title">FreshRetail</h3>
+          <div class="roll__text">
+            <p class="roll__lede" data-i18n="p1.lede">Stock forecasting for fresh-product retail, powered by machine learning.</p>
+            <p data-i18n="p1.desc">Enter or upload a store's sales history and FreshRetail forecasts demand for each product, recommends how much to restock, and raises alerts before the shelf runs out. The offline model, an ensemble of LightGBM and CatBoost trained on the FreshRetailNet-50K dataset, reached a WAPE of 27.55%, better than the best result in the dataset's own paper (29.02%). The web version runs entirely in the browser through Pyodide, no server needed.</p>
+            <ul class="stack" aria-label="Tech stack"><li>Python</li><li>Flask</li><li>LightGBM</li><li>CatBoost</li><li>XGBoost</li><li>scikit-learn</li><li>pandas</li><li>SQLite</li><li>Pyodide</li><li>Chart.js</li><li>Bootstrap</li></ul>
+            <ul class="links">
+              <li><a href="https://devinawiyani-cahyadi.github.io/freshretail-app/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-out"/></svg><span data-i18n="l.app">Open the app</span></a></li>
+              <li><a href="https://youtu.be/6UGoad4a9ZU" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-play"/></svg><span data-i18n="l.video">Demo video</span></a></li>
+              <li><a href="https://github.com/devinawiyani-cahyadi/freshretail-app" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-code"/></svg><span data-i18n="l.code">Source code</span></a></li>
+            </ul>
           </div>
         </div>
       </article>
 
-      <!-- 02 Coffee Shop -->
-      <article class="project flip reveal">
-        <div class="shot browser">
-          <div class="bar"><i></i><i></i><i></i><span>coffee.shop · business management</span></div>
-          <img src="assets/img/coffee-shop.jpg" alt="Coffee Shop Management dashboard with revenue, cups sold, transactions and store count" loading="lazy" width="1440" height="900" />
+      <!-- Project 2 -->
+      <article class="roll" aria-labelledby="p2">
+        <div class="strip" data-roll="COFFEE SHOP" data-start="4">
+          <button class="frame" type="button" data-full="assets/img/coffee-1.webp"><img src="assets/img/coffee-1.webp" width="1440" height="900" loading="lazy" alt="Coffee shop management dashboard showing revenue, cups sold, transactions and store count"><span class="frame__cap" data-i18n="p2.f1">Dashboard</span></button>
+          <button class="frame" type="button" data-full="assets/img/coffee-2.webp"><img src="assets/img/coffee-2.webp" width="1440" height="900" loading="lazy" alt="Business analytics page with brand market comparison and competitor density"><span class="frame__cap" data-i18n="p2.f2">Business analytics</span></button>
+          <button class="frame" type="button" data-full="assets/img/coffee-3.webp"><img src="assets/img/coffee-3.webp" width="1440" height="900" loading="lazy" alt="Transaction management table with edit and delete actions"><span class="frame__cap" data-i18n="p2.f3">Transactions (CRUD)</span></button>
         </div>
-        <div class="info">
-          <p class="num">02 — Database · Web</p>
-          <h3>Coffee Shop Management</h3>
-          <p class="tagline">A business dashboard where every change lands straight in MySQL.</p>
-          <p>
-            A management system for coffee-shop chains: brands, cities, stores, products, customer segments, and daily
-            sales. Every add, edit, and delete in the app is written to a normalized MySQL database in real time — and
-            the database itself guards the data.
-          </p>
-          <ul class="feat">
-            <li>Dashboard and business analytics by brand, city, store, product, discount, and amenity</li>
-            <li>Full CRUD for master data and transactions, with auto-generated IDs that continue the dataset (BR05 → BR06)</li>
-            <li>Foreign keys prevent insertion, update, and deletion anomalies; deleting a transaction cascades to its relations</li>
-            <li>Many-to-many transaction ↔ amenity links, duplicate checks, search, and CSV export</li>
-          </ul>
-          <ul class="stack">
-            <li>PHP 8</li><li>MySQL</li><li>PDO</li><li>JavaScript</li><li>HTML</li><li>CSS</li><li>phpMyAdmin</li>
-          </ul>
-          <div class="links">
-            <a class="btn btn-ink btn-sm" href="https://coffeeshopmanagement.infinityfreeapp.com/" target="_blank" rel="noopener">Live app ↗</a>
-            <a class="btn btn-line btn-sm" href="https://github.com/devinawiyani-cahyadi/coffee-shop-management" target="_blank" rel="noopener">GitHub</a>
-            <a class="btn btn-line btn-sm" href="https://youtu.be/0j3tk2FAHFU" target="_blank" rel="noopener">▶ Video</a>
+        <div class="roll__body">
+          <h3 id="p2" class="roll__title">Coffee Shop Management</h3>
+          <div class="roll__text">
+            <p class="roll__lede" data-i18n="p2.lede">A business database for coffee shop chains, from master data to daily sales.</p>
+            <p data-i18n="p2.desc">Manage brands, cities, stores, products and daily transactions from one dashboard. Every add, edit and delete is written straight to the MySQL database, with foreign-key protection so related records never break. IDs are generated by the system, revenue is calculated for each transaction, and the analytics page compares brands, stores and competitors. Transactions export to CSV.</p>
+            <ul class="stack" aria-label="Tech stack"><li>PHP 8 (PDO)</li><li>MySQL</li><li>JavaScript</li><li>HTML</li><li>CSS</li></ul>
+            <ul class="links">
+              <li><a href="https://coffeeshopmanagement.infinityfreeapp.com/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-out"/></svg><span data-i18n="l.live">Live site (MySQL)</span></a></li>
+              <li><a href="https://devinawiyani-cahyadi.github.io/coffee-shop-management/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-out"/></svg><span data-i18n="l.static">Browser demo</span></a></li>
+              <li><a href="https://youtu.be/0j3tk2FAHFU" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-play"/></svg><span data-i18n="l.video">Demo video</span></a></li>
+              <li><a href="https://github.com/devinawiyani-cahyadi/coffee-shop-management" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-code"/></svg><span data-i18n="l.code">Source code</span></a></li>
+            </ul>
           </div>
         </div>
       </article>
 
-      <!-- 03 MyAyoda -->
-      <article class="project reveal">
-        <div class="shot browser">
-          <div class="bar"><i></i><i></i><i></i><span>myayoda · wellness clinic</span></div>
-          <img src="assets/img/myayoda.jpg" alt="MyAyoda booking page with a calendar and available doctor time slots" loading="lazy" width="1440" height="900" />
+      <!-- Project 3 -->
+      <article class="roll" aria-labelledby="p3">
+        <div class="strip" data-roll="MYAYODA" data-start="7">
+          <button class="frame" type="button" data-full="assets/img/myayoda-1.webp"><img src="assets/img/myayoda-1.webp" width="1440" height="900" loading="lazy" alt="MyAyoda home page: Wellness Refined, with a Book Now button over a clinic photo"><span class="frame__cap" data-i18n="p3.f1">Home (high fidelity)</span></button>
+          <button class="frame" type="button" data-full="assets/img/myayoda-2.webp"><img src="assets/img/myayoda-2.webp" width="1440" height="900" loading="lazy" alt="Appointment booking page with a month calendar"><span class="frame__cap" data-i18n="p3.f2">Booking calendar</span></button>
+          <button class="frame" type="button" data-full="assets/img/myayoda-3.webp"><img src="assets/img/myayoda-3.webp" width="1440" height="900" loading="lazy" alt="Grey low-fidelity wireframe of the MyAyoda home and booking layout"><span class="frame__cap" data-i18n="p3.f3">Low-fidelity wireframe</span></button>
         </div>
-        <div class="info">
-          <p class="num">03 — Web App · UX</p>
-          <h3>MyAyoda</h3>
-          <p class="tagline">Book a clinic appointment in a few taps — no phone queue.</p>
-          <p>
-            An online booking experience for a wellness clinic in Alam Sutera. Patients pick a date, see each doctor’s
-            open time slots, confirm, and get everything they need for the visit — designed from low-fidelity
-            wireframes up to a working high-fidelity web app.
-          </p>
-          <ul class="feat">
-            <li>Calendar booking with real-time doctor schedules and time slots</li>
-            <li>QR code booking ticket and a “My Schedule” page with booking history</li>
-            <li>Browser notification reminders three hours before the appointment</li>
-            <li>Star ratings for feedback, clinic info, and directions with Google Maps</li>
-          </ul>
-          <ul class="stack">
-            <li>HTML</li><li>Tailwind CSS</li><li>JavaScript</li><li>localStorage</li><li>QRCode.js</li><li>Notification API</li><li>Google Maps</li>
-          </ul>
-          <div class="links">
-            <a class="btn btn-ink btn-sm" href="https://devinawiyani-cahyadi.github.io/MyAyoda/" target="_blank" rel="noopener">Live app ↗</a>
-            <a class="btn btn-line btn-sm" href="https://github.com/devinawiyani-cahyadi/MyAyoda" target="_blank" rel="noopener">GitHub</a>
-            <a class="btn btn-line btn-sm" href="https://youtu.be/6uzwXaMGJqY" target="_blank" rel="noopener">▶ Video</a>
+        <div class="roll__body">
+          <h3 id="p3" class="roll__title">MyAyoda</h3>
+          <div class="roll__text">
+            <p class="roll__lede" data-i18n="p3.lede">Online appointment booking for a wellness clinic in Alam Sutera.</p>
+            <p data-i18n="p3.desc">Patients pick a date and a time slot on the calendar, confirm, and receive a medical ticket with a QR code, a booking reminder and a list of upcoming visits under My Schedule, then rate the experience. The project runs the full path from a low-fidelity wireframe to a high-fidelity web prototype that actually works.</p>
+            <ul class="stack" aria-label="Tech stack"><li>HTML</li><li>Tailwind CSS</li><li>JavaScript</li><li>QRCode.js</li><li>Font Awesome</li><li>Google Maps embed</li></ul>
+            <ul class="links">
+              <li><a href="https://devinawiyani-cahyadi.github.io/MyAyoda/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-out"/></svg><span data-i18n="l.proto">Try the prototype</span></a></li>
+              <li><a href="https://youtu.be/6uzwXaMGJqY" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-play"/></svg><span data-i18n="l.video">Demo video</span></a></li>
+              <li><a href="https://github.com/devinawiyani-cahyadi/MyAyoda" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-code"/></svg><span data-i18n="l.code">Source code</span></a></li>
+            </ul>
           </div>
         </div>
       </article>
 
-      <!-- 04 Waste2Farm -->
-      <article class="project flip reveal">
-        <div class="shot plain">
-          <img src="assets/img/waste2farm.jpg" alt="Four Waste2Farm mobile screens: onboarding, role selection, my orders and profile" loading="lazy" width="1440" height="900" />
+      <!-- Project 4 -->
+      <article class="roll" aria-labelledby="p4">
+        <div class="strip" data-roll="WASTE2FARM" data-start="10">
+          <button class="frame" type="button" data-full="assets/img/waste2farm-1.webp"><img src="assets/img/waste2farm-1.webp" width="1440" height="900" loading="lazy" alt="Waste2Farm case study page: Turning food waste into farm value, with three phone screens"><span class="frame__cap" data-i18n="p4.f1">Case study page</span></button>
+          <button class="frame" type="button" data-full="assets/img/waste2farm-2.webp"><img src="assets/img/waste2farm-2.webp" width="1440" height="900" loading="lazy" alt="Five key app screens: onboarding, welcome, marketplace, orders and profile"><span class="frame__cap" data-i18n="p4.f2">Key app screens</span></button>
+          <button class="frame" type="button" data-full="assets/img/waste2farm-3.webp"><img src="assets/img/waste2farm-3.webp" width="1440" height="900" loading="lazy" alt="Problem cards and the two-sided marketplace explanation"><span class="frame__cap" data-i18n="p4.f3">Problem and solution</span></button>
         </div>
-        <div class="info">
-          <p class="num">04 — UI/UX · Mobile prototype</p>
-          <h3>Waste2Farm</h3>
-          <p class="tagline">A marketplace that turns food-industry waste into farm value.</p>
-          <p>
-            Bakeries, canteens, restaurants, and markets throw away organic waste every day, while farmers pay for
-            fertiliser. Waste2Farm connects them: producers sell compostable waste, and farmers buy it as affordable
-            raw material for compost — a small loop for a circular economy.
-          </p>
-          <ul class="feat">
-            <li>Separate journeys for waste producers (sellers) and farmers (buyers)</li>
-            <li>Marketplace with categories, price per kg, distance, and seller ratings</li>
-            <li>Orders with status tracking, contact seller, and confirm receipt</li>
-            <li>Built through design thinking: research, requirements, user flows, and an interactive Figma prototype</li>
-          </ul>
-          <ul class="stack">
-            <li>Figma</li><li>Design Thinking</li><li>UX Research</li><li>User Flows</li><li>Mobile UI</li><li>Prototyping</li>
-          </ul>
-          <div class="links">
-            <a class="btn btn-ink btn-sm" href="https://devinawiyani-cahyadi.github.io/waste2farm-ux-case-study/" target="_blank" rel="noopener">Live prototype ↗</a>
-            <a class="btn btn-line btn-sm" href="https://github.com/devinawiyani-cahyadi/waste2farm-ux-case-study" target="_blank" rel="noopener">GitHub</a>
-            <a class="btn btn-line btn-sm" href="https://youtu.be/8kKX7fVI3A8" target="_blank" rel="noopener">▶ Video</a>
+        <div class="roll__body">
+          <h3 id="p4" class="roll__title">Waste2Farm</h3>
+          <div class="roll__text">
+            <p class="roll__lede" data-i18n="p4.lede">A marketplace app concept that turns food waste into farm value.</p>
+            <p data-i18n="p4.desc">Bakeries, canteens, restaurants and markets throw away organic waste every day, while farmers pay for chemical fertiliser. Waste2Farm connects the two: producers list compostable waste by weight and price per kilo, and farmers browse by category, distance and rating, order, pay and track the delivery. Designed in Figma through a design-thinking process, from empathize to test, and presented as an interactive case-study page.</p>
+            <ul class="stack" aria-label="Tech stack"><li>Figma</li><li>UX research</li><li>Prototyping</li><li>HTML</li><li>CSS</li></ul>
+            <ul class="links">
+              <li><a href="https://devinawiyani-cahyadi.github.io/waste2farm-ux-case-study/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-out"/></svg><span data-i18n="l.case">Case study</span></a></li>
+              <li><a href="https://www.figma.com/proto/YiGStWfQbRmKF8l5YQ3eGP/Untitled?node-id=0-1" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-out"/></svg><span data-i18n="l.figma">Figma prototype</span></a></li>
+              <li><a href="https://youtu.be/8kKX7fVI3A8" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-play"/></svg><span data-i18n="l.video">Demo video</span></a></li>
+              <li><a href="https://github.com/devinawiyani-cahyadi/waste2farm-ux-case-study" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-code"/></svg><span data-i18n="l.code">Source code</span></a></li>
+            </ul>
           </div>
         </div>
       </article>
 
-      <!-- 05 eNVision -->
-      <article class="project reveal">
-        <div class="shot browser">
-          <div class="bar"><i></i><i></i><i></i><span>envision · eyewear</span></div>
-          <img src="assets/img/envision.jpg" alt="eNVision home page with the headline See the World in Style and three new eyewear frames" loading="lazy" width="1440" height="900" />
+      <!-- Project 5 -->
+      <article class="roll" aria-labelledby="p5">
+        <div class="strip" data-roll="ENVISION" data-start="13">
+          <button class="frame" type="button" data-full="assets/img/envision-1.webp"><img src="assets/img/envision-1.webp" width="1440" height="900" loading="lazy" alt="eNVision home page: See the World in Style, with three featured frames"><span class="frame__cap" data-i18n="p5.f1">Home</span></button>
+          <button class="frame" type="button" data-full="assets/img/envision-2.webp"><img src="assets/img/envision-2.webp" width="1440" height="900" loading="lazy" alt="Frame collection page with eyewear product cards"><span class="frame__cap" data-i18n="p5.f2">Frame collection</span></button>
+          <button class="frame" type="button" data-full="assets/img/envision-3.webp"><img src="assets/img/envision-3.webp" width="1440" height="900" loading="lazy" alt="Order form with a live order summary panel"><span class="frame__cap" data-i18n="p5.f3">Order form</span></button>
         </div>
-        <div class="info">
-          <p class="num">05 — Web · HCI</p>
-          <h3>eNVision</h3>
-          <p class="tagline">An eyewear store website, from Figma to code.</p>
-          <p>
-            A storefront for a premium eyewear brand. Visitors browse the frame collection, check prices, place an
-            order, and learn about the store — first designed in Figma with HCI principles, then built as a
-            responsive website.
-          </p>
-          <ul class="feat">
-            <li>Product catalog of frames with materials, details, and prices</li>
-            <li>Order form with service options, add-ons, and a live order summary and total</li>
-            <li>Loyalty rewards with Silver, Gold, Platinum, and Diamond tiers</li>
-            <li>About page with the brand story, store contact, and location</li>
-          </ul>
-          <ul class="stack">
-            <li>HTML</li><li>CSS</li><li>JavaScript</li><li>Figma</li><li>HCI</li>
-          </ul>
-          <div class="links">
-            <a class="btn btn-ink btn-sm" href="https://devinawiyani-cahyadi.github.io/envision-hci-aol/" target="_blank" rel="noopener">Live site ↗</a>
-            <a class="btn btn-line btn-sm" href="https://github.com/devinawiyani-cahyadi/envision-hci-aol" target="_blank" rel="noopener">GitHub</a>
-            <a class="btn btn-line btn-sm" href="https://youtu.be/lWWDeDY7Ogg" target="_blank" rel="noopener">▶ Video</a>
+        <div class="roll__body">
+          <h3 id="p5" class="roll__title">eNVision</h3>
+          <div class="roll__text">
+            <p class="roll__lede" data-i18n="p5.lede">An eyewear store website, designed in Figma, then built by hand.</p>
+            <p data-i18n="p5.desc">Five pages for an eyewear brand: home, a frame collection, a loyalty program with four member tiers, an about page and an order form. As visitors choose a frame, a service and add-ons, the order summary and total update on the spot.</p>
+            <ul class="stack" aria-label="Tech stack"><li>Figma</li><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+            <ul class="links">
+              <li><a href="https://devinawiyani-cahyadi.github.io/envision-hci-aol/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-out"/></svg><span data-i18n="l.site">Visit the site</span></a></li>
+              <li><a href="https://youtu.be/lWWDeDY7Ogg" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-play"/></svg><span data-i18n="l.video">Demo video</span></a></li>
+              <li><a href="https://github.com/devinawiyani-cahyadi/envision-hci-aol" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-code"/></svg><span data-i18n="l.code">Source code</span></a></li>
+            </ul>
           </div>
         </div>
       </article>
-    </section>
 
-    <!-- EDUCATION -->
-    <section class="edu" id="education">
-      <div class="section-head reveal">
-        <p class="kicker">Education &amp; experience</p>
-        <h2>Where I’m <em>learning</em> and <em>creating.</em></h2>
+      <p class="sheet__more"><a href="https://github.com/devinawiyani-cahyadi" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-gh"/></svg><span data-i18n="work.more">More on GitHub</span><svg aria-hidden="true"><use href="#i-arrow"/></svg></a></p>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="about" id="about" aria-labelledby="about-title">
+    <div class="wrap about__grid">
+      <h2 id="about-title" class="h2 about__title" data-i18n="about.title">Between code and camera</h2>
+      <div class="about__body">
+        <p class="about__big" data-i18n="about.p1">I'm Devina, a third-semester Computer Science student at BINUS University. Outside class I work as a content creator at BINUS, so my days move between a code editor and a camera roll.</p>
+        <p data-i18n="about.p2">Both jobs ask the same question: will the person on the other side get it? That's why my projects go past "it runs". A forecasting app should explain what to restock, a booking flow should feel calm, and a prototype should be easy to tap through. I enjoy taking an idea from a rough wireframe all the way to something people can actually open and use.</p>
       </div>
-      <div class="edu-grid">
-        <article class="card reveal">
-          <p class="card-k">Education</p>
-          <h3>BINUS University</h3>
-          <p class="card-sub">Bachelor of Computer Science</p>
-          <p class="card-meta">BINUSIAN 2029 · currently in semester 3</p>
-        </article>
-        <article class="card reveal">
-          <p class="card-k">Experience</p>
-          <h3>Content Creator</h3>
-          <p class="card-sub">BINUS University</p>
-          <p class="card-meta">Creating content and telling stories for the BINUS community</p>
-        </article>
+      <dl class="facts">
+        <div><dt data-i18n="about.k1">Studying</dt><dd data-i18n="about.v1">Computer Science, BINUS University</dd></div>
+        <div><dt data-i18n="about.k2">Class of</dt><dd>Binusian 2029</dd></div>
+        <div><dt data-i18n="about.k3">Working as</dt><dd data-i18n="about.v3">Content creator at BINUS</dd></div>
+        <div><dt data-i18n="about.k4">Based in</dt><dd>Alam Sutera, Tangerang</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="contact" id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <h2 id="contact-title" class="contact__title" data-i18n="contact.title">Have a project, a role or a collab in mind?</h2>
+      <p class="contact__sub" data-i18n="contact.sub">My inbox is open. Say hello, or tell me about the project.</p>
+      <div class="contact__mail">
+        <a class="contact__addr" href="mailto:wiyanidevina@gmail.com">wiyanidevina@gmail.com</a>
+        <button class="copy" type="button" data-copy="wiyanidevina@gmail.com">
+          <svg aria-hidden="true" class="copy__i1"><use href="#i-copy"/></svg>
+          <svg aria-hidden="true" class="copy__i2"><use href="#i-check"/></svg>
+          <span class="copy__label" data-i18n="contact.copy">Copy</span>
+        </button>
       </div>
-    </section>
+      <ul class="social">
+        <li><a href="https://www.instagram.com/devinawiyanii/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-ig"/></svg>@devinawiyanii</a></li>
+        <li><a href="https://github.com/devinawiyani-cahyadi" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-gh"/></svg>devinawiyani-cahyadi</a></li>
+      </ul>
+    </div>
+  </section>
+</main>
 
-    <!-- CONTACT -->
-    <section class="contact" id="contact">
-      <div class="contact-inner reveal">
-        <p class="kicker light">Contact</p>
-        <h2>Have an idea, a project, <br />or just want to <em>say hi?</em></h2>
-        <a class="mail" href="mailto:wiyanidevina@gmail.com">wiyanidevina@gmail.com <span aria-hidden="true">→</span></a>
-        <ul class="socials">
-          <li><a href="https://github.com/devinawiyani-cahyadi" target="_blank" rel="noopener"><span>GitHub</span>devinawiyani-cahyadi</a></li>
-          <li><a href="https://instagram.com/devinawiyanii" target="_blank" rel="noopener"><span>Instagram</span>@devinawiyanii</a></li>
-          <li><a href="mailto:wiyanidevina@gmail.com"><span>Email</span>wiyanidevina@gmail.com</a></li>
-        </ul>
-      </div>
-    </section>
-  </main>
+<footer class="foot">
+  <div class="wrap foot__row">
+    <p>© <span id="year">2026</span> Devina Wiyani Cahyadi</p>
+    <p class="edgeprint foot__edge" aria-hidden="true"><span>END OF ROLL</span><span>▸</span><span>15</span></p>
+    <a href="#top" data-i18n="foot.top">Back to top</a>
+  </div>
+</footer>
 
-  <footer class="foot">
-    <span>© 2026 Devina Wiyani Cahyadi</span>
-    <a href="#top">Back to top ↑</a>
-  </footer>
+<dialog class="lightbox" id="lightbox" aria-label="Enlarged frame">
+  <button class="lightbox__close" type="button" data-close aria-label="Close"><svg aria-hidden="true"><use href="#i-close"/></svg></button>
+  <figure>
+    <img alt="" id="lightbox-img">
+    <figcaption id="lightbox-cap"></figcaption>
+  </figure>
+</dialog>
 
-  <script src="assets/main.js"></script>
+<div class="loupe" id="loupe" aria-hidden="true"></div>
+
+<script src="assets/js/main.js" defer></script>
 </body>
 </html>

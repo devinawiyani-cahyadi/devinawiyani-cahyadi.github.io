@@ -241,9 +241,10 @@ h1, h2, h3, p, figure, pre { margin: 0; }
   font: 400 clamp(1.35rem, 2.6vw, 1.9rem)/1 var(--f-display); white-space: nowrap;
 }
 .marquee__track svg { width: .7em; height: .7em; color: var(--accent); }
-@media (prefers-reduced-motion: no-preference) {
-  .marquee__track { animation: marquee 40s linear infinite; }
-}
+/* decorative and slow, so it runs everywhere; with reduced motion it just drifts at half speed */
+.marquee__track { animation: marquee 40s linear infinite; }
+@media (max-width: 720px) { .marquee__track { animation-duration: 28s; } }
+@media (prefers-reduced-motion: reduce) { .marquee__track { animation-duration: 80s; } }
 @keyframes marquee { to { transform: translateX(calc(-50% - 1rem)); } }
 
 /* ======================= ABOUT ======================= */

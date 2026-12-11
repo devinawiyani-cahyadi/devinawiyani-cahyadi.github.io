@@ -92,6 +92,10 @@
 
   /* ---------------- open at the top; in-page links scroll without leaving #section in the address ---------------- */
   if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+  const toTop = () => { if (!location.hash) window.scrollTo({ top: 0, left: 0, behavior: "instant" }); };
+  toTop();
+  addEventListener("load", toTop);
+  addEventListener("pageshow", e => { if (e.persisted) toTop(); });
   document.addEventListener("click", e => {
     const a = e.target.closest('a[href^="#"]');
     if (!a || a.classList.contains("skip") || e.defaultPrevented) return;

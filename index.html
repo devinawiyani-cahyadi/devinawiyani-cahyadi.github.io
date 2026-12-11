@@ -95,6 +95,7 @@
       </div>
       <span class="sticker sticker--a"><svg aria-hidden="true"><use href="#i-cam"/></svg><span data-i18n="st.creator">Content Creator @ BINUS</span></span>
       <span class="sticker sticker--b"><svg aria-hidden="true"><use href="#i-tree"/></svg><span data-i18n="st.c">C &amp; Data Structures</span></span>
+      <span class="sticker sticker--d"><svg aria-hidden="true"><use href="#i-pen"/></svg><span data-i18n="st.ux">UI/UX Design</span></span>
       <span class="sticker sticker--c"><svg aria-hidden="true"><use href="#i-spark"/></svg>Binusian 2029</span>
     </figure>
   </section>
@@ -127,23 +128,44 @@
     </div>
 
     <div class="wrap">
-      <ul class="strengths">
-        <li>
-          <svg aria-hidden="true"><use href="#i-tree"/></svg>
-          <h3 data-i18n="s1.t">C &amp; Data Structures</h3>
-          <p data-i18n="s1.d">Structs, Tries, recursion, sorting, searching and dynamic memory allocation.</p>
-        </li>
-        <li>
-          <svg aria-hidden="true"><use href="#i-layers"/></svg>
-          <h3 data-i18n="s2.t">Web Development</h3>
-          <p data-i18n="s2.d">Python and Flask, PHP and MySQL, JavaScript, and machine learning for forecasting.</p>
-        </li>
-        <li>
-          <svg aria-hidden="true"><use href="#i-pen"/></svg>
-          <h3 data-i18n="s3.t">UI/UX Design</h3>
-          <p data-i18n="s3.d">Wireframes, Figma prototypes and UX case studies.</p>
-        </li>
-      </ul>
+      <div class="skills">
+        <details class="skill" open>
+          <summary>
+            <span class="skill__icon"><svg aria-hidden="true"><use href="#i-tree"/></svg></span>
+            <span class="skill__head"><h3 data-i18n="s1.t">C &amp; Data Structures</h3><span class="skill__count" data-i18n="s1.n">2 projects</span></span>
+            <svg class="skill__chev" aria-hidden="true"><use href="#i-down"/></svg>
+          </summary>
+          <div class="skill__body">
+            <p data-i18n="s1.d">Structs, Tries, recursion, sorting, searching and dynamic memory allocation.</p>
+            <ul class="skill__chips"><li>C</li><li>Structs</li><li>Trie</li><li>Recursion</li><li>Bubble Sort</li><li>Linear Search</li><li>malloc</li><li>File I/O</li></ul>
+            <a class="skill__link" href="#work" data-jump="c"><span data-i18n="s1.l">See C projects</span><svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </div>
+        </details>
+        <details class="skill">
+          <summary>
+            <span class="skill__icon"><svg aria-hidden="true"><use href="#i-layers"/></svg></span>
+            <span class="skill__head"><h3 data-i18n="s2.t">Web Development</h3><span class="skill__count" data-i18n="s2.n">4 projects</span></span>
+            <svg class="skill__chev" aria-hidden="true"><use href="#i-down"/></svg>
+          </summary>
+          <div class="skill__body">
+            <p data-i18n="s2.d">Python and Flask, PHP and MySQL, JavaScript, and machine learning for forecasting.</p>
+            <ul class="skill__chips"><li>Python</li><li>Flask</li><li>PHP</li><li>MySQL</li><li>JavaScript</li><li>Tailwind CSS</li><li>SQLite</li><li>Machine Learning</li></ul>
+            <a class="skill__link" href="#work" data-jump="web"><span data-i18n="s2.l">See web projects</span><svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </div>
+        </details>
+        <details class="skill">
+          <summary>
+            <span class="skill__icon"><svg aria-hidden="true"><use href="#i-pen"/></svg></span>
+            <span class="skill__head"><h3 data-i18n="s3.t">UI/UX Design</h3><span class="skill__count" data-i18n="s3.n">3 projects</span></span>
+            <svg class="skill__chev" aria-hidden="true"><use href="#i-down"/></svg>
+          </summary>
+          <div class="skill__body">
+            <p data-i18n="s3.d">Wireframes, Figma prototypes and UX case studies.</p>
+            <ul class="skill__chips"><li>Figma</li><li>Wireframing</li><li>Prototyping</li><li>UX Research</li><li>Design Thinking</li></ul>
+            <a class="skill__link" href="#work" data-jump="ux"><span data-i18n="s3.l">See UI/UX projects</span><svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </div>
+        </details>
+      </div>
     </div>
   </section>
 
@@ -164,8 +186,8 @@
         <h2 id="work-title" class="h2" data-i18n="work.title">Selected work</h2>
         <div class="filters" role="group" aria-label="Filter projects">
           <button type="button" data-filter="all" aria-pressed="true"><span data-i18n="f.all">All</span> <sup>7</sup></button>
-          <button type="button" data-filter="web" aria-pressed="false"><span data-i18n="f.web">Web apps</span> <sup>3</sup></button>
-          <button type="button" data-filter="ux" aria-pressed="false"><span>UI/UX</span> <sup>2</sup></button>
+          <button type="button" data-filter="web" aria-pressed="false"><span data-i18n="f.web">Web apps</span> <sup>4</sup></button>
+          <button type="button" data-filter="ux" aria-pressed="false"><span>UI/UX</span> <sup>3</sup></button>
           <button type="button" data-filter="c" aria-pressed="false"><span data-i18n="f.c">C &amp; Data Structures</span> <sup>2</sup></button>
         </div>
       </div>

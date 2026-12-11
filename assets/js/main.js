@@ -12,13 +12,15 @@
     "nav.about": "Tentang", "nav.work": "Karya", "nav.contact": "Kontak",
     "hero.line": "Mahasiswi Computer Science di BINUS University yang juga aktif sebagai Content Creator. Memiliki ketertarikan dalam pemrograman, struktur data, database, pengembangan web, serta UI/UX Design.",
     "hero.cta": "Lihat karya saya", "hero.talk": "Hubungi saya",
-    "st.creator": "Content Creator @ BINUS", "st.c": "C & Struktur Data",
+    "st.creator": "Content Creator @ BINUS", "st.c": "C & Struktur Data", "st.ux": "Desain UI/UX",
     "about.title": "Halo, saya Devina.",
     "about.p1": "Saya mahasiswi Computer Science semester 3 di BINUS University. Saya memiliki dasar yang kuat di pemrograman C dan struktur data, dan juga membangun aplikasi web, mulai dari prediksi stok berbasis machine learning sampai dasbor berbasis database.",
     "about.p2": "Selain kuliah, saya bekerja sebagai Content Creator di BINUS. Pengalaman ini memengaruhi cara saya mendesain: saya berusaha membuat karya yang jelas, rapi, dan mudah dipahami.",
     "s1.t": "C & Struktur Data", "s1.d": "Struct, Trie, rekursi, sorting, searching, dan alokasi memori dinamis.",
     "s2.t": "Pengembangan Web", "s2.d": "Python dan Flask, PHP dan MySQL, JavaScript, serta machine learning untuk prediksi.",
     "s3.t": "Desain UI/UX", "s3.d": "Wireframe, prototipe Figma, dan studi kasus UX.",
+    "s1.n": "2 proyek", "s2.n": "4 proyek", "s3.n": "3 proyek",
+    "s1.l": "Lihat proyek C", "s2.l": "Lihat proyek web", "s3.l": "Lihat proyek UI/UX",
     "cr.title": "Content Creator di BINUS University",
     "cr.text": "Sejak 2025, di samping kuliah, saya membuat konten untuk BINUS University yang dipublikasikan di akun TikTok @binusambassador.",
     "work.title": "Karya pilihan",
@@ -98,6 +100,20 @@
     $$(".filters button").forEach(b => b.setAttribute("aria-pressed", String(b === btn)));
     grid.classList.toggle("is-filtered", f !== "all");
     $$(".card", grid).forEach(c => { c.hidden = f !== "all" && !c.dataset.cat.split(" ").includes(f); });
+  }));
+
+  /* ---------------- skills: cards on desktop, accordion on mobile ---------------- */
+  const wide = matchMedia("(min-width: 821px)");
+  const skills = $$(".skill");
+  function layoutSkills() {
+    skills.forEach((d, i) => { d.open = wide.matches ? true : i === 0; });
+  }
+  skills.forEach(d => $("summary", d).addEventListener("click", e => { if (wide.matches) e.preventDefault(); }));
+  layoutSkills();
+  wide.addEventListener("change", layoutSkills);
+  $$("[data-jump]").forEach(a => a.addEventListener("click", () => {
+    const b = $(`.filters button[data-filter="${a.dataset.jump}"]`);
+    if (b) b.click();
   }));
 
   /* ---------------- gallery ---------------- */

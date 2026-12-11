@@ -1,27 +1,11 @@
 /* ==========================================================
    Devina Wiyani Cahyadi · Portfolio
-   Elegant, a little playful. Three palettes, one system.
+   Baby blue and mocha, with a dark mode.
    ========================================================== */
 
+/* Baby blue & mocha. Light by default, espresso at night. */
 :root,
-[data-palette="navy"] {
-  --bg: #0d1b33;
-  --bg-2: #112344;
-  --surface: #152a52;
-  --surface-2: #1b3463;
-  --text: #f5efe2;
-  --text-2: #b9c1d6;
-  --line: rgb(224 196 138 / .2);
-  --accent: #d9b56c;
-  --accent-2: #f0d9a4;
-  --on-accent: #1b1407;
-  --soft: rgb(217 181 108 / .12);
-  --glow: rgb(217 181 108 / .16);
-  --code-bg: #0a1529;
-  --shadow: 0 30px 60px -30px rgb(0 0 0 / .6);
-  color-scheme: dark;
-}
-[data-palette="sky"] {
+[data-theme="light"] {
   --bg: #dbe8f3;
   --bg-2: #cddff0;
   --surface: #f3f8fc;
@@ -31,6 +15,7 @@
   --line: rgb(90 60 42 / .16);
   --accent: #7b4e33;
   --accent-2: #a87452;
+  --tag: #7b4e33;
   --on-accent: #fff8f1;
   --soft: rgb(123 78 51 / .09);
   --glow: rgb(255 255 255 / .7);
@@ -38,22 +23,23 @@
   --shadow: 0 30px 60px -30px rgb(58 41 31 / .35);
   color-scheme: light;
 }
-[data-palette="blush"] {
-  --bg: #f6e3e2;
-  --bg-2: #f0d4d4;
-  --surface: #fdf6f4;
-  --surface-2: #f8eae8;
-  --text: #3e261f;
-  --text-2: #6f5047;
-  --line: rgb(90 50 40 / .16);
-  --accent: #8d5744;
-  --accent-2: #b97f68;
-  --on-accent: #fff7f3;
-  --soft: rgb(141 87 68 / .09);
-  --glow: rgb(255 255 255 / .7);
-  --code-bg: #32221d;
-  --shadow: 0 30px 60px -30px rgb(62 38 31 / .35);
-  color-scheme: light;
+[data-theme="dark"] {
+  --bg: #1b1411;
+  --bg-2: #221915;
+  --surface: #2a1f1a;
+  --surface-2: #332620;
+  --text: #e3edf6;
+  --text-2: #aec2d4;
+  --line: rgb(168 200 226 / .15);
+  --accent: #c99a74;
+  --accent-2: #e2bd9c;
+  --tag: #a9cbe6;
+  --on-accent: #22160f;
+  --soft: rgb(168 200 226 / .1);
+  --glow: rgb(140 180 214 / .1);
+  --code-bg: #140f0c;
+  --shadow: 0 30px 60px -30px rgb(0 0 0 / .7);
+  color-scheme: dark;
 }
 
 :root {
@@ -140,19 +126,19 @@ h1, h2, h3, p, figure, pre { margin: 0; }
 }
 .nav__links a:hover, .nav__links a[aria-current="true"] { color: var(--text); background: var(--soft); }
 .nav__tools { display: flex; align-items: center; gap: .5rem; }
-.palette, .lang {
+.lang {
   display: flex; align-items: center; gap: 2px; padding: 3px;
   border: 1px solid var(--line); border-radius: 999px;
 }
-.palette button {
-  width: 34px; height: 34px; border: 0; border-radius: 50%; background: none; display: grid; place-items: center;
+.theme {
+  width: 42px; height: 42px; border-radius: 50%; border: 1px solid var(--line); background: transparent;
+  display: grid; place-items: center; color: var(--text); transition: border-color .3s, background-color .3s;
 }
-.sw { width: 20px; height: 20px; border-radius: 50%; display: block; transition: transform .3s var(--ease); box-shadow: inset 0 0 0 1px rgb(0 0 0 / .12); }
-.sw--navy  { background: linear-gradient(135deg, #0d1b33 50%, #d9b56c 50%); }
-.sw--sky   { background: linear-gradient(135deg, #cddff0 50%, #7b4e33 50%); }
-.sw--blush { background: linear-gradient(135deg, #f3d9d8 50%, #8d5744 50%); }
-.palette button[aria-checked="true"] { box-shadow: 0 0 0 1.5px var(--accent); }
-.palette button:hover .sw { transform: rotate(45deg) scale(1.08); }
+.theme:hover { border-color: var(--accent); background: var(--soft); }
+.theme svg { grid-area: 1 / 1; width: 20px; height: 20px; transition: transform .5s var(--ease), opacity .3s; }
+.theme__moon { opacity: 0; transform: rotate(-60deg) scale(.6); }
+[data-theme="dark"] .theme__sun { opacity: 0; transform: rotate(60deg) scale(.6); }
+[data-theme="dark"] .theme__moon { opacity: 1; transform: none; }
 .lang button {
   border: 0; background: none; min-width: 38px; height: 34px; border-radius: 999px;
   font: 500 .75rem/1 var(--f-mono); letter-spacing: .06em; color: var(--text-2);
@@ -165,8 +151,7 @@ h1, h2, h3, p, figure, pre { margin: 0; }
 @media (max-width: 420px) {
   .nav__mark { font-size: 1.3rem; }
   .nav__tools { gap: .3rem; }
-  .palette button { width: 30px; height: 30px; }
-  .sw { width: 18px; height: 18px; }
+  .theme { width: 38px; height: 38px; }
   .lang button { min-width: 32px; height: 30px; }
 }
 
@@ -336,8 +321,7 @@ h1, h2, h3, p, figure, pre { margin: 0; }
 .card__body { padding: 1.6rem 1.2rem 1.3rem; display: flex; flex-direction: column; flex: 1; }
 .card--wide .card__body { padding: 1.5rem 1.75rem; }
 .tags { display: flex; flex-wrap: wrap; gap: .4rem; order: 2; margin-top: .9rem; }
-.tags li { font-size: .75rem; font-weight: 600; letter-spacing: .02em; padding: .3rem .7rem; border-radius: 999px; background: var(--soft); color: var(--accent); }
-[data-palette="navy"] .tags li { color: var(--accent-2); }
+.tags li { font-size: .75rem; font-weight: 600; letter-spacing: .02em; padding: .3rem .7rem; border-radius: 999px; background: var(--soft); color: var(--tag); }
 .card__title { order: 1; font: 400 clamp(1.9rem, 3vw, 2.5rem)/1.05 var(--f-display); letter-spacing: -0.015em; }
 .card__lede { order: 3; margin-top: 1rem; font-size: 1.125rem; font-weight: 500; line-height: 1.45; color: var(--text); }
 .card__desc { order: 4; margin-top: .65rem; color: var(--text-2); font-size: 1rem; }

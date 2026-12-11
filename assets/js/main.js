@@ -10,44 +10,44 @@
   const ID = {
     "skip": "Langsung ke karya",
     "nav.about": "Tentang", "nav.work": "Karya", "nav.contact": "Kontak",
-    "hero.line": "Mahasiswi Computer Science sekaligus Content Creator di BINUS University. Jago bahasa C, berpikir lewat struktur data, dan membangun aplikasi web yang tampil secantik cara kerjanya.",
-    "hero.cta": "Lihat karya saya", "hero.talk": "Yuk, ngobrol",
+    "hero.line": "Mahasiswi Computer Science sekaligus Content Creator di BINUS University.",
+    "hero.cta": "Lihat karya saya", "hero.talk": "Hubungi saya",
     "st.creator": "Content Creator @ BINUS", "st.c": "C & Struktur Data",
-    "about.title": "Pola pikir engineer, mata seorang kreator.",
-    "about.p1": "Saya Devina, mahasiswi Computer Science semester 3 di BINUS University. Fondasi saya adalah bahasa C: saya sudah menulis program yang memuat ribuan data ke dalam struct, mengurutkan dan mencarinya dengan algoritma buatan sendiri, serta menyimpan satu kamus utuh di dalam Trie yang saya bangun dari nol.",
-    "about.p2": "Dari sana saya terus naik level: prediksi berbasis machine learning dengan Python, dasbor berbasis database dengan PHP dan MySQL, serta antarmuka yang dirancang di Figma sebelum satu baris kode ditulis. Membuat konten mengajarkan saya bahwa karya yang hebat harus langsung dipahami dalam hitungan detik, dan insting itu saya bawa ke setiap aplikasi yang saya buat.",
-    "s1.t": "Fondasi yang kuat", "s1.d": "Pemrograman C dan struktur data: Trie, struct, rekursi, sorting, searching, dan memori dinamis dengan malloc.",
-    "s2.t": "Membangun full-stack", "s2.d": "Python dan Flask, PHP dan MySQL, JavaScript, serta model machine learning yang mengubah riwayat penjualan menjadi keputusan restock.",
-    "s3.t": "Desain & storytelling", "s3.d": "Prototipe Figma, studi kasus UX, dan kepekaan seorang content creator tentang apa yang membuat orang berhenti dan melihat.",
-    "cr.title": "Content Creator di BINUS University.",
-    "cr.text": "Di luar coding, saya membuat konten untuk BINUS University, mengubah momen-momen kampus menjadi konten yang bikin orang berhenti scroll. Di sinilah saya mengasah hal yang dibutuhkan setiap produk: kejelasan, timing, dan tahu persis sedang bicara dengan siapa.",
+    "about.title": "Halo, saya Devina.",
+    "about.p1": "Saya mahasiswi Computer Science semester 3 di BINUS University. Saya memiliki dasar yang kuat di pemrograman C dan struktur data, dan juga membangun aplikasi web, mulai dari prediksi stok berbasis machine learning sampai dasbor berbasis database.",
+    "about.p2": "Selain kuliah, saya bekerja sebagai Content Creator di BINUS. Pengalaman ini memengaruhi cara saya mendesain: saya berusaha membuat karya yang jelas, rapi, dan mudah dipahami.",
+    "s1.t": "C & Struktur Data", "s1.d": "Struct, Trie, rekursi, sorting, searching, dan alokasi memori dinamis.",
+    "s2.t": "Pengembangan Web", "s2.d": "Python dan Flask, PHP dan MySQL, JavaScript, serta machine learning untuk prediksi.",
+    "s3.t": "Desain UI/UX", "s3.d": "Wireframe, prototipe Figma, dan studi kasus UX.",
+    "cr.title": "Content Creator di BINUS University",
+    "cr.text": "Selain kuliah, saya membuat konten untuk BINUS University. Lihat karya saya di Instagram.",
     "work.title": "Karya pilihan",
     "f.all": "Semua", "f.web": "Aplikasi web", "f.c": "C & Struktur Data",
     "t.web": "Aplikasi web", "t.mobile": "Konsep aplikasi mobile", "t.site": "Website", "t.c": "Program C", "t.algo": "Algoritma", "t.ds": "Struktur Data",
     "l.app": "Buka aplikasi", "l.video": "Video demo", "l.code": "Kode sumber", "l.live": "Situs live",
     "l.proto": "Coba prototipe", "l.case": "Studi kasus", "l.figma": "Prototipe Figma", "l.site": "Kunjungi situs",
-    "p1.lede": "Prediksi stok pintar untuk ritel produk segar.",
-    "p1.desc": "Unggah riwayat penjualan toko, lalu FreshRetail memprediksi permintaan setiap produk, merekomendasikan jumlah restock, dan memberi peringatan sebelum rak kosong. Model ensemble LightGBM dan CatBoost-nya, yang dilatih dengan dataset FreshRetailNet-50K, mencapai WAPE 27,55%, mengalahkan hasil terbaik di paper riset dataset tersebut (29,02%). Versi web-nya berjalan sepenuhnya di browser lewat Pyodide.",
-    "p2.lede": "Satu dasbor untuk menjalankan seluruh jaringan coffee shop.",
+    "p1.lede": "Prediksi stok untuk ritel produk segar.",
+    "p1.desc": "Unggah riwayat penjualan toko, lalu FreshRetail memprediksi permintaan setiap produk, merekomendasikan jumlah restock, dan memberi peringatan sebelum rak kosong. Model ensemble LightGBM dan CatBoost-nya, yang dilatih dengan dataset FreshRetailNet-50K, mencapai WAPE 27,55%, lebih rendah dari hasil terbaik di paper dataset tersebut (29,02%). Versi web-nya berjalan sepenuhnya di browser lewat Pyodide.",
+    "p2.lede": "Sistem manajemen untuk jaringan coffee shop.",
     "p2.desc": "Kelola brand, kota, gerai, produk, dan transaksi harian di satu tempat. Setiap tambah, ubah, dan hapus langsung tersimpan ke MySQL, dengan proteksi foreign key yang menjaga data saling terhubung tetap utuh. ID dibuat otomatis, revenue dihitung per transaksi, dan halaman analitik membandingkan brand, gerai, serta kompetitor.",
-    "p3.lede": "Booking janji temu klinik dalam beberapa ketukan.",
+    "p3.lede": "Booking janji temu klinik secara online.",
     "p3.desc": "Pasien memilih tanggal dan jam, mengonfirmasi, lalu mendapat tiket medis dengan kode QR, pengingat booking, dan halaman Jadwal Saya untuk kunjungan berikutnya, kemudian memberi rating. Dikerjakan dari wireframe low fidelity sampai prototipe web high fidelity yang benar-benar berfungsi.",
     "p4.lede": "Mengubah limbah makanan menjadi nilai untuk pertanian.",
     "p4.desc": "Konsep marketplace yang mempertemukan toko roti, kantin, restoran, dan pasar dengan petani yang membutuhkan bahan kompos terjangkau. Penjual memasang limbah organik per berat dan harga per kilo; petani mencari berdasarkan kategori, jarak, dan rating, lalu memesan, membayar, dan melacak pengiriman. Dirancang di Figma melalui proses design thinking yang lengkap.",
-    "p5.lede": "Butik kacamata, dari Figma menjadi kode.",
+    "p5.lede": "Website untuk toko kacamata.",
     "p5.desc": "Lima halaman untuk brand kacamata: beranda, koleksi frame, program loyalitas empat tingkat, tentang, dan form pemesanan yang ringkasan serta totalnya langsung berubah saat pengunjung memilih frame, layanan, dan add-on.",
-    "p6.lede": "7.369 restoran, diurutkan dan dicari dengan C murni.",
+    "p6.lede": "Program pengolah data restoran dengan bahasa C.",
     "p6.desc": "Program command-line yang memuat CSV berisi 7.369 restoran ke dalam array struct, lalu bisa menampilkan sejumlah baris, mencari berdasarkan kolom, mengurutkan naik atau turun dengan bubble sort buatan sendiri, dan mengekspor hasilnya ke file CSV baru. Semua input divalidasi, dari jumlah baris sampai nama kolom.",
-    "p7.lede": "Kamus berbasis Trie, ditulis dari nol dengan C.",
+    "p7.lede": "Kamus kata slang berbasis Trie dengan bahasa C.",
     "p7.desc": "Tambahkan kata slang baru beserta artinya (atau perbarui yang sudah ada), cari kata apa pun secara instan, tampilkan semua kata dengan awalan tertentu, dan jelajahi seluruh kamus secara alfabetis. Dibangun di atas Trie dengan memori dinamis dan traversal rekursif, plus validasi input di setiap menu.",
     "work.more": "Lihat lebih banyak di GitHub",
-    "contact.title": "Yuk, ciptakan sesuatu yang layak dibagikan.",
-    "contact.sub": "Punya ide, proyek, atau kesempatan menarik? Saya senang mendengarnya.",
+    "contact.title": "Hubungi saya",
+    "contact.sub": "Silakan hubungi saya lewat email atau Instagram.",
     "contact.copy": "Salin email", "contact.copied": "Tersalin!",
     "foot.made": "Computer Science · BINUS University · Alam Sutera", "foot.top": "Kembali ke atas",
-    "g.of": "dari",
+    "g.of": "dari", "theme.toDark": "Ganti ke mode gelap", "theme.toLight": "Ganti ke mode terang",
   };
-  const EN = { "contact.copied": "Copied!", "g.of": "of" };
+  const EN = { "contact.copied": "Copied!", "g.of": "of", "theme.toDark": "Switch to dark mode", "theme.toLight": "Switch to light mode" };
   $$("[data-i18n]").forEach(el => { EN[el.dataset.i18n] = el.textContent; });
   let lang = "en";
   const t = k => (lang === "id" ? ID[k] : EN[k]) ?? EN[k] ?? k;
@@ -57,21 +57,27 @@
     $$("[data-i18n]").forEach(el => { el.textContent = t(el.dataset.i18n); });
     $$(".lang button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.lang === next)));
     store.set("lang", next);
+    const tg = document.getElementById("theme-toggle");
+    if (tg) tg.setAttribute("aria-label", document.documentElement.dataset.theme === "dark" ? t("theme.toLight") : t("theme.toDark"));
   }
   const savedLang = store.get("lang") || ((navigator.language || "").toLowerCase().startsWith("id") ? "id" : "en");
   if (savedLang !== "en") setLang(savedLang);
   $$(".lang button").forEach(b => b.addEventListener("click", () => setLang(b.dataset.lang)));
 
-  /* ---------------- palette ---------------- */
-  const THEME = { navy: "#0d1b33", sky: "#dbe8f3", blush: "#f6e3e2" };
-  function setPalette(p) {
-    document.documentElement.dataset.palette = p;
-    $$(".palette button").forEach(b => b.setAttribute("aria-checked", String(b.dataset.palette === p)));
-    const m = $('meta[name="theme-color"]'); if (m) m.content = THEME[p];
-    store.set("palette", p);
+  /* ---------------- dark mode ---------------- */
+  const toggle = $("#theme-toggle");
+  const BAR = { light: "#dbe8f3", dark: "#1b1411" };
+  function setTheme(mode, save) {
+    document.documentElement.dataset.theme = mode;
+    const dark = mode === "dark";
+    toggle.setAttribute("aria-pressed", String(dark));
+    toggle.setAttribute("aria-label", dark ? t("theme.toLight") : t("theme.toDark"));
+    const m = $('meta[name="theme-color"]'); if (m) m.content = BAR[mode];
+    if (save) store.set("theme", mode);
   }
-  setPalette(document.documentElement.dataset.palette || "navy");
-  $$(".palette button").forEach(b => b.addEventListener("click", () => setPalette(b.dataset.palette)));
+  setTheme(document.documentElement.dataset.theme === "dark" ? "dark" : "light", false);
+  toggle.addEventListener("click", () => setTheme(document.documentElement.dataset.theme === "dark" ? "light" : "dark", true));
+  matchMedia("(prefers-color-scheme: dark)").addEventListener("change", e => { if (!store.get("theme")) setTheme(e.matches ? "dark" : "light", false); });
 
   /* ---------------- nav ---------------- */
   const nav = $("#nav");

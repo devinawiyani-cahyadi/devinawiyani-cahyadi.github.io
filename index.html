@@ -1,18 +1,21 @@
 <!DOCTYPE html>
-<html lang="en" data-palette="navy">
+<html lang="en" data-theme="light">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Devina Wiyani Cahyadi · Portfolio</title>
-<meta name="description" content="Devina Wiyani Cahyadi: Computer Science student and Content Creator at BINUS University. C programming, data structures, web apps and UI/UX.">
+<meta name="description" content="Devina Wiyani Cahyadi, Computer Science student and Content Creator at BINUS University. Projects in C, data structures, web development and UI/UX.">
 <meta property="og:title" content="Devina Wiyani Cahyadi · Portfolio">
-<meta property="og:description" content="Computer Science student and Content Creator at BINUS University. C, data structures, web apps and UI/UX.">
+<meta property="og:description" content="Computer Science student and Content Creator at BINUS University.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://devinawiyani-cahyadi.github.io/assets/img/devina.webp">
-<meta name="theme-color" content="#0d1b33">
+<meta name="theme-color" content="#dbe8f3">
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <script>
-  try { var p = localStorage.getItem("palette"); if (p) document.documentElement.dataset.palette = p; } catch (e) {}
+  try {
+    var t = localStorage.getItem("theme") || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+    document.documentElement.dataset.theme = t;
+  } catch (e) {}
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -40,6 +43,8 @@
     <symbol id="i-cam" viewBox="0 0 24 24"><path d="M4 8a2 2 0 0 1 2-2h2l1.5-2h5L16 6h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><circle cx="12" cy="12.5" r="3.5" fill="none" stroke="currentColor" stroke-width="1.7"/></symbol>
     <symbol id="i-tree" viewBox="0 0 24 24"><circle cx="12" cy="5" r="2.3" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="6" cy="17" r="2.3" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="18" cy="17" r="2.3" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M10.7 6.9 7.2 15M13.3 6.9l3.5 8.1" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
     <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5 9-5Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="m3 12.5 9 5 9-5M3 16.5l9 5 9-5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6 6 6M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4 6 18M18 6l1.4-1.4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
     <symbol id="i-pen" viewBox="0 0 24 24"><path d="M4 20l1-4L16 5l3 3L8 19l-4 1Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="m14 7 3 3" fill="none" stroke="currentColor" stroke-width="1.7"/></symbol>
   </defs>
 </svg>
@@ -56,11 +61,10 @@
     </ul>
   </nav>
   <div class="nav__tools">
-    <div class="palette" role="radiogroup" aria-label="Colour palette">
-      <button type="button" role="radio" data-palette="navy" aria-checked="true" title="Navy &amp; Gold"><span class="sw sw--navy"></span><span class="sr" >Navy &amp; Gold</span></button>
-      <button type="button" role="radio" data-palette="sky" aria-checked="false" title="Baby Blue &amp; Mocha"><span class="sw sw--sky"></span><span class="sr">Baby Blue &amp; Mocha</span></button>
-      <button type="button" role="radio" data-palette="blush" aria-checked="false" title="Blush &amp; Cocoa"><span class="sw sw--blush"></span><span class="sr">Blush &amp; Cocoa</span></button>
-    </div>
+    <button class="theme" type="button" id="theme-toggle" aria-label="Switch to dark mode" aria-pressed="false">
+      <svg class="theme__sun" aria-hidden="true"><use href="#i-sun"/></svg>
+      <svg class="theme__moon" aria-hidden="true"><use href="#i-moon"/></svg>
+    </button>
     <div class="lang" role="group" aria-label="Language">
       <button type="button" data-lang="en" aria-pressed="true">EN</button>
       <button type="button" data-lang="id" aria-pressed="false">ID</button>
@@ -77,10 +81,10 @@
         <span class="hero__first">Devina</span>
         <span class="hero__rest">Wiyani Cahyadi</span>
       </h1>
-      <p class="hero__line" data-i18n="hero.line">Computer Science student and Content Creator at BINUS University. I write solid C, think in data structures, and ship web apps that look as good as they work.</p>
+      <p class="hero__line" data-i18n="hero.line">Computer Science student and Content Creator at BINUS University.</p>
       <div class="hero__actions">
         <a class="btn btn--solid" href="#work"><span data-i18n="hero.cta">View my work</span><svg aria-hidden="true"><use href="#i-down"/></svg></a>
-        <a class="btn btn--line" href="#contact"><span data-i18n="hero.talk">Let's talk</span><svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <a class="btn btn--line" href="#contact"><span data-i18n="hero.talk">Contact me</span><svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
       </div>
     </div>
 
@@ -114,10 +118,10 @@
   <!-- ============ ABOUT ============ -->
   <section class="about" id="about" aria-labelledby="about-title">
     <div class="wrap about__grid">
-      <h2 id="about-title" class="h2" data-i18n="about.title">An engineer's mind, a creator's eye.</h2>
+      <h2 id="about-title" class="h2" data-i18n="about.title">Hi, I'm Devina.</h2>
       <div class="about__body">
-        <p class="about__lead" data-i18n="about.p1">I'm Devina, a third-semester Computer Science student at BINUS University. My foundation is C: I've written programs that load thousands of records into structs, sort and search them by hand, and store a whole dictionary in a Trie I built from scratch.</p>
-        <p data-i18n="about.p2">From there I keep moving up the stack: machine-learning forecasting in Python, database-driven dashboards in PHP and MySQL, and interfaces designed in Figma before a single line of code. Creating content taught me that great work has to click in seconds, and I bring that same instinct to every app I build.</p>
+        <p class="about__lead" data-i18n="about.p1">I'm a third-semester Computer Science student at BINUS University. I have a solid foundation in C programming and data structures, and I also build web applications, from machine-learning stock forecasting to database-driven dashboards.</p>
+        <p data-i18n="about.p2">Alongside my studies, I work as a Content Creator at BINUS. That experience shapes how I design: I aim for work that is clear, tidy and easy to understand.</p>
       </div>
     </div>
 
@@ -125,18 +129,18 @@
       <ul class="strengths">
         <li>
           <svg aria-hidden="true"><use href="#i-tree"/></svg>
-          <h3 data-i18n="s1.t">Strong fundamentals</h3>
-          <p data-i18n="s1.d">C programming and data structures: Tries, structs, recursion, sorting, searching and dynamic memory with malloc.</p>
+          <h3 data-i18n="s1.t">C &amp; Data Structures</h3>
+          <p data-i18n="s1.d">Structs, Tries, recursion, sorting, searching and dynamic memory allocation.</p>
         </li>
         <li>
           <svg aria-hidden="true"><use href="#i-layers"/></svg>
-          <h3 data-i18n="s2.t">Full-stack builds</h3>
-          <p data-i18n="s2.d">Python and Flask, PHP and MySQL, JavaScript, and machine-learning models that turn sales history into restock decisions.</p>
+          <h3 data-i18n="s2.t">Web Development</h3>
+          <p data-i18n="s2.d">Python and Flask, PHP and MySQL, JavaScript, and machine learning for forecasting.</p>
         </li>
         <li>
           <svg aria-hidden="true"><use href="#i-pen"/></svg>
-          <h3 data-i18n="s3.t">Design &amp; storytelling</h3>
-          <p data-i18n="s3.d">Figma prototypes, UX case studies, and a content creator's sense for what makes people stop and look.</p>
+          <h3 data-i18n="s3.t">UI/UX Design</h3>
+          <p data-i18n="s3.d">Wireframes, Figma prototypes and UX case studies.</p>
         </li>
       </ul>
     </div>
@@ -146,8 +150,8 @@
   <section class="creator" aria-labelledby="creator-title">
     <div class="wrap creator__inner">
       <svg class="creator__icon" aria-hidden="true"><use href="#i-cam"/></svg>
-      <h2 id="creator-title" class="creator__title" data-i18n="cr.title">Content Creator at BINUS University.</h2>
-      <p class="creator__text" data-i18n="cr.text">Beyond the code, I create content for BINUS University, turning campus moments into posts people actually stop scrolling for. It's where I sharpened the skills every product needs: clarity, timing, and knowing exactly who you're talking to.</p>
+      <h2 id="creator-title" class="creator__title" data-i18n="cr.title">Content Creator at BINUS University</h2>
+      <p class="creator__text" data-i18n="cr.text">Besides studying, I create content for BINUS University. Follow my work on Instagram.</p>
       <a class="btn btn--line" href="https://www.instagram.com/devinawiyanii/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-ig"/></svg><span>@devinawiyanii</span></a>
     </div>
   </section>
@@ -176,8 +180,8 @@
           <div class="card__body">
             <ul class="tags"><li data-i18n="t.web">Web app</li><li>Machine Learning</li></ul>
             <h3 id="p1" class="card__title">FreshRetail</h3>
-            <p class="card__lede" data-i18n="p1.lede">Smart stock forecasting for fresh-product retail.</p>
-            <p class="card__desc" data-i18n="p1.desc">Upload a store's sales history and FreshRetail predicts demand for every product, recommends how much to restock, and sends alerts before shelves run empty. Its LightGBM and CatBoost ensemble, trained on the FreshRetailNet-50K dataset, reached a WAPE of 27.55%, beating the best result in the dataset's own research paper (29.02%). The web version runs fully in the browser with Pyodide.</p>
+            <p class="card__lede" data-i18n="p1.lede">Stock forecasting for fresh-product retail.</p>
+            <p class="card__desc" data-i18n="p1.desc">Upload a store's sales history and FreshRetail predicts demand for every product, recommends how much to restock, and sends alerts before shelves run empty. Its LightGBM and CatBoost ensemble, trained on the FreshRetailNet-50K dataset, reached a WAPE of 27.55%, lower than the best result reported in the dataset's paper (29.02%). The web version runs fully in the browser with Pyodide.</p>
             <ul class="stack"><li>Python</li><li>Flask</li><li>LightGBM</li><li>CatBoost</li><li>XGBoost</li><li>scikit-learn</li><li>pandas</li><li>SQLite</li><li>Pyodide</li><li>Chart.js</li></ul>
             <ul class="links">
               <li><a href="https://devinawiyani-cahyadi.github.io/freshretail-app/" target="_blank" rel="noopener"><span data-i18n="l.app">Open the app</span><svg aria-hidden="true"><use href="#i-out"/></svg></a></li>
@@ -196,7 +200,7 @@
           <div class="card__body">
             <ul class="tags"><li data-i18n="t.web">Web app</li><li>Database</li></ul>
             <h3 id="p2" class="card__title">Coffee Shop Management</h3>
-            <p class="card__lede" data-i18n="p2.lede">One dashboard to run a whole coffee shop chain.</p>
+            <p class="card__lede" data-i18n="p2.lede">A management system for coffee shop chains.</p>
             <p class="card__desc" data-i18n="p2.desc">Manage brands, cities, stores, products and daily transactions in one place. Every create, update and delete goes straight to MySQL, with foreign-key protection that keeps related data intact. IDs are generated automatically, revenue is calculated per transaction, and an analytics page compares brands, stores and competitors.</p>
             <ul class="stack"><li>PHP 8 (PDO)</li><li>MySQL</li><li>JavaScript</li><li>HTML</li><li>CSS</li></ul>
             <ul class="links">
@@ -216,7 +220,7 @@
           <div class="card__body">
             <ul class="tags"><li data-i18n="t.web">Web app</li><li>UI/UX</li></ul>
             <h3 id="p3" class="card__title">MyAyoda</h3>
-            <p class="card__lede" data-i18n="p3.lede">Book a clinic appointment in a few calm taps.</p>
+            <p class="card__lede" data-i18n="p3.lede">Online appointment booking for a clinic.</p>
             <p class="card__desc" data-i18n="p3.desc">Patients choose a date and time slot, confirm, and receive a medical ticket with a QR code, a booking reminder and a My Schedule page for upcoming visits, then rate their experience. Taken all the way from a low-fidelity wireframe to a working high-fidelity web prototype.</p>
             <ul class="stack"><li>HTML</li><li>Tailwind CSS</li><li>JavaScript</li><li>QRCode.js</li><li>Google Maps</li></ul>
             <ul class="links">
@@ -257,7 +261,7 @@
           <div class="card__body">
             <ul class="tags"><li data-i18n="t.site">Website</li><li>UI/UX</li></ul>
             <h3 id="p5" class="card__title">eNVision</h3>
-            <p class="card__lede" data-i18n="p5.lede">An eyewear boutique, from Figma to code.</p>
+            <p class="card__lede" data-i18n="p5.lede">A website for an eyewear store.</p>
             <p class="card__desc" data-i18n="p5.desc">Five pages for an eyewear brand: home, frame collection, a four-tier loyalty program, about, and an order form whose summary and total update instantly as visitors pick a frame, service and add-ons.</p>
             <ul class="stack"><li>Figma</li><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
             <ul class="links">
@@ -291,7 +295,7 @@ Your choice: <span class="caret"></span></pre>
           <div class="card__body">
             <ul class="tags"><li data-i18n="t.c">C program</li><li data-i18n="t.algo">Algorithms</li></ul>
             <h3 id="p6" class="card__title">Restaurant Data Explorer</h3>
-            <p class="card__lede" data-i18n="p6.lede">7,369 restaurants, sorted and searched in pure C.</p>
+            <p class="card__lede" data-i18n="p6.lede">A restaurant data program written in C.</p>
             <p class="card__desc" data-i18n="p6.desc">A command-line program that loads a CSV of 7,369 restaurants into an array of structs, then lets you display any number of rows, search by column, sort ascending or descending with a hand-written bubble sort, and export the results to a new CSV file. Every input is validated, from row counts to column names.</p>
             <ul class="stack"><li>C</li><li>Structs</li><li>File I/O</li><li>Bubble Sort</li><li>Linear Search</li><li>CSV</li></ul>
             <ul class="links">
@@ -325,7 +329,7 @@ Choose menu: <span class="caret"></span></pre>
           <div class="card__body">
             <ul class="tags"><li data-i18n="t.c">C program</li><li data-i18n="t.ds">Data Structures</li></ul>
             <h3 id="p7" class="card__title">Slang Dictionary</h3>
-            <p class="card__lede" data-i18n="p7.lede">A Trie-powered dictionary, written from scratch in C.</p>
+            <p class="card__lede" data-i18n="p7.lede">A slang dictionary built on a Trie in C.</p>
             <p class="card__desc" data-i18n="p7.desc">Release a new slang word with its meaning (or update an existing one), look up any word instantly, list every word that starts with a given prefix, and browse the whole dictionary in alphabetical order. Built on a Trie with dynamic memory and recursive traversal, with input validation on every menu.</p>
             <ul class="stack"><li>C</li><li>Trie</li><li>Recursion</li><li>malloc</li><li>Prefix Search</li></ul>
             <ul class="links">
@@ -343,8 +347,8 @@ Choose menu: <span class="caret"></span></pre>
   <!-- ============ CONTACT ============ -->
   <section class="contact" id="contact" aria-labelledby="contact-title">
     <div class="wrap contact__inner">
-      <h2 id="contact-title" class="contact__title" data-i18n="contact.title">Let's create something worth sharing.</h2>
-      <p class="contact__sub" data-i18n="contact.sub">Have an idea, a project or an opportunity in mind? I would love to hear about it.</p>
+      <h2 id="contact-title" class="contact__title" data-i18n="contact.title">Get in touch</h2>
+      <p class="contact__sub" data-i18n="contact.sub">Feel free to reach me by email or on Instagram.</p>
       <div class="contact__mail">
         <a class="contact__addr" href="mailto:wiyanidevina@gmail.com">wiyanidevina@gmail.com</a>
         <button class="copy" type="button" data-copy="wiyanidevina@gmail.com">

@@ -9,7 +9,14 @@
   /* ---------------- language ---------------- */
   const ID = {
     "skip": "Langsung ke karya",
-    "nav.about": "Tentang", "nav.work": "Karya", "nav.contact": "Kontak",
+    "nav.about": "Tentang", "nav.work": "Karya", "nav.certs": "Sertifikat", "nav.contact": "Kontak",
+    "certs.title": "Sertifikat", "f.comp": "Kompetisi", "f.ws": "Workshop & Seminar", "f.vol": "Volunteer",
+    "k.comp": "Kompetisi", "k.ws": "Workshop", "k.vol": "Volunteer",
+    "d.ux": "Agu – Sep 2026", "d.cf": "Jul – Sep 2026", "d.h2": "10 Agu 2026", "d.h1": "27 Jul 2026",
+    "d.bs": "24 – 26 Okt 2025", "d.vw": "2 Agu 2026", "d.va": "12 Jul 2026",
+    "ct.vw": "Bermain bersama Opa & Oma Panti Wreda Griya Nugraha",
+    "ct.va": "Melukis celengan bersama adik-adik Panti Asuhan Al-Husna",
+    "cert.view": "Lihat sertifikat",
     "hero.line": "Mahasiswi Computer Science di BINUS University yang juga aktif sebagai Content Creator. Memiliki ketertarikan dalam UI/UX Design, pemrograman C, struktur data, dan database.",
     "hero.cta": "Lihat karya saya", "hero.talk": "Hubungi saya",
     "st.creator": "Content Creator @ BINUS", "st.c": "C & Struktur Data", "st.ux": "Desain UI/UX",
@@ -49,26 +56,29 @@
     "foot.made": "Computer Science · BINUS University · Alam Sutera", "foot.top": "Kembali ke atas",
     "g.of": "dari", "theme.toDark": "Ganti ke mode gelap", "theme.toLight": "Ganti ke mode terang",
   };
-  const EN = { "contact.copied": "Copied!", "g.of": "of", "theme.toDark": "Switch to dark mode", "theme.toLight": "Switch to light mode" };
+  const EN = { "cert.view": "View certificate", "contact.copied": "Copied!", "g.of": "of", "theme.toDark": "Switch to dark mode", "theme.toLight": "Switch to light mode" };
   $$("[data-i18n]").forEach(el => { EN[el.dataset.i18n] = el.textContent; });
   let lang = "en";
   const t = k => (lang === "id" ? ID[k] : EN[k]) ?? EN[k] ?? k;
+  const labelCerts = () => $$(".cert").forEach(c => $(".cert__media", c).setAttribute("aria-label", `${t("cert.view")}: ${$(".cert__title", c).textContent}`));
   function setLang(next) {
     lang = next;
     document.documentElement.lang = next;
     $$("[data-i18n]").forEach(el => { el.textContent = t(el.dataset.i18n); });
     $$(".lang button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.lang === next)));
+    labelCerts();
     store.set("lang", next);
     const tg = document.getElementById("theme-toggle");
     if (tg) tg.setAttribute("aria-label", document.documentElement.dataset.theme === "dark" ? t("theme.toLight") : t("theme.toDark"));
   }
   const savedLang = store.get("lang") || ((navigator.language || "").toLowerCase().startsWith("id") ? "id" : "en");
   if (savedLang !== "en") setLang(savedLang);
+  labelCerts();
   $$(".lang button").forEach(b => b.addEventListener("click", () => setLang(b.dataset.lang)));
 
   /* ---------------- dark mode ---------------- */
   const toggle = $("#theme-toggle");
-  const BAR = { light: "#dbe8f3", dark: "#1b1411" };
+  const BAR = { light: "#dbe8f3", dark: "#0a1120" };
   function setTheme(mode, save) {
     document.documentElement.dataset.theme = mode;
     const dark = mode === "dark";
@@ -94,13 +104,15 @@
   onScroll();
 
   /* ---------------- filters ---------------- */
-  const grid = $(".grid");
-  $$(".filters button").forEach(btn => btn.addEventListener("click", () => {
-    const f = btn.dataset.filter;
-    $$(".filters button").forEach(b => b.setAttribute("aria-pressed", String(b === btn)));
-    grid.classList.toggle("is-filtered", f !== "all");
-    $$(".card", grid).forEach(c => { c.hidden = f !== "all" && !c.dataset.cat.split(" ").includes(f); });
-  }));
+  $$(".filters").forEach(group => {
+    const list = $("[data-list]", group.closest("section"));
+    $$("button", group).forEach(btn => btn.addEventListener("click", () => {
+      const f = btn.dataset.filter;
+      $$("button", group).forEach(b => b.setAttribute("aria-pressed", String(b === btn)));
+      list.classList.toggle("is-filtered", f !== "all");
+      $$(":scope > [data-cat]", list).forEach(c => { c.hidden = f !== "all" && !c.dataset.cat.split(" ").includes(f); });
+    }));
+  });
 
   /* ---------------- skills: cards on desktop, accordion on mobile ---------------- */
   const wide = matchMedia("(min-width: 821px)");
@@ -112,7 +124,7 @@
   layoutSkills();
   wide.addEventListener("change", layoutSkills);
   $$("[data-jump]").forEach(a => a.addEventListener("click", () => {
-    const b = $(`.filters button[data-filter="${a.dataset.jump}"]`);
+    const b = $(`#work .filters button[data-filter="${a.dataset.jump}"]`);
     if (b) b.click();
   }));
 
@@ -125,19 +137,27 @@
     envision: [["envision-1", "Home", "Beranda"], ["envision-2", "Frame collection", "Koleksi frame"], ["envision-3", "Order form", "Form pemesanan"]],
   };
   const dlg = $("#gallery"), gImg = $("#gallery-img"), gCap = $("#gallery-cap"), gPos = $("#gallery-pos");
-  let set = null, idx = 0, title = "";
+  let set = null, idx = 0;
   function show() {
-    const [file, en, id] = set[idx];
-    gImg.src = `assets/img/${file}.webp`;
-    gImg.alt = `${title}: ${lang === "id" ? id : en}`;
-    gCap.textContent = `${title} · ${lang === "id" ? id : en}`;
+    const it = set[idx], cap = it.cap();
+    gImg.src = it.src;
+    gImg.alt = cap;
+    gCap.textContent = cap;
     gPos.textContent = `${idx + 1} ${t("g.of")} ${set.length}`;
   }
-  $$("[data-gallery]").forEach(b => b.addEventListener("click", () => {
-    set = G[b.dataset.gallery]; idx = 0;
-    title = $(".card__title", b.closest(".card")).textContent;
+  function open() {
     show();
     if (typeof dlg.showModal === "function") dlg.showModal(); else window.open(gImg.src, "_blank");
+  }
+  $$("[data-gallery]").forEach(b => b.addEventListener("click", () => {
+    const title = $(".card__title", b.closest(".card")).textContent;
+    set = G[b.dataset.gallery].map(([file, en, id]) => ({ src: `assets/img/${file}.webp`, cap: () => `${title} · ${lang === "id" ? id : en}` }));
+    idx = 0; open();
+  }));
+  $$("[data-cert]").forEach(b => b.addEventListener("click", () => {
+    const shown = $$(".cert").filter(c => !c.hidden);
+    set = shown.map(c => ({ src: c.dataset.full, cap: () => `${$(".cert__title", c).textContent} · ${$(".cert__org", c).textContent}` }));
+    idx = shown.indexOf(b.closest(".cert")); open();
   }));
   dlg.addEventListener("click", e => {
     if (e.target === dlg || e.target.closest("[data-close]")) return dlg.close();

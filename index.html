@@ -59,6 +59,7 @@
     <ul class="nav__links">
       <li><a href="#about" data-i18n="nav.about">About</a></li>
       <li><a href="#work" data-i18n="nav.work">Work</a></li>
+      <li><a href="#certificates" data-i18n="nav.certs">Certificates</a></li>
       <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
     </ul>
   </nav>
@@ -133,7 +134,7 @@
 
     <div class="wrap">
       <div class="skills">
-        <details class="skill" open>
+        <details class="skill skill--wide" open>
           <summary>
             <span class="skill__icon"><svg aria-hidden="true"><use href="#i-tree"/></svg></span>
             <span class="skill__head"><h3 data-i18n="s1.t">C &amp; Data Structures</h3><span class="skill__count" data-i18n="s1.n">2 projects</span></span>
@@ -196,7 +197,7 @@
         </div>
       </div>
 
-      <div class="grid">
+      <div class="grid" data-list>
 
         <!-- FreshRetail -->
         <article class="card card--wide" data-cat="web db" aria-labelledby="p1">
@@ -372,6 +373,95 @@ Choose menu: <span class="caret"></span></pre>
     </div>
   </section>
 
+  <!-- ============ CERTIFICATES ============ -->
+  <section class="certs-sec" id="certificates" aria-labelledby="certs-title">
+    <div class="wrap">
+      <div class="work__head">
+        <h2 id="certs-title" class="h2" data-i18n="certs.title">Certificates</h2>
+        <div class="filters" role="group" aria-label="Filter certificates">
+          <button type="button" data-filter="all" aria-pressed="true"><span data-i18n="f.all">All</span> <sup>9</sup></button>
+          <button type="button" data-filter="comp" aria-pressed="false"><span data-i18n="f.comp">Competitions</span> <sup>4</sup></button>
+          <button type="button" data-filter="ws" aria-pressed="false"><span data-i18n="f.ws">Workshops &amp; Seminars</span> <sup>3</sup></button>
+          <button type="button" data-filter="vol" aria-pressed="false"><span data-i18n="f.vol">Volunteering</span> <sup>2</sup></button>
+        </div>
+      </div>
+      <ul class="certs" data-list>
+        <li class="cert" data-cat="comp" data-full="assets/img/certs/ux-today.webp">
+          <button class="cert__media" type="button" data-cert aria-label="View certificate"><img src="assets/img/certs/ux-today-sm.webp" alt="" width="640" height="453" loading="lazy" decoding="async"></button>
+          <div class="cert__body">
+            <p class="cert__meta"><span class="cert__kind" data-i18n="k.comp">Competition</span><span data-i18n="d.ux">Aug – Sep 2026</span></p>
+            <h3 class="cert__title">UX Today · IT Today 2026</h3>
+            <p class="cert__org">IPB University · Team Browny</p>
+          </div>
+        </li>
+        <li class="cert" data-cat="comp" data-full="assets/img/certs/compfest.webp">
+          <button class="cert__media" type="button" data-cert aria-label="View certificate"><img src="assets/img/certs/compfest-sm.webp" alt="" width="640" height="453" loading="lazy" decoding="async"></button>
+          <div class="cert__body">
+            <p class="cert__meta"><span class="cert__kind" data-i18n="k.comp">Competition</span><span data-i18n="d.cf">Jul – Sep 2026</span></p>
+            <h3 class="cert__title">AI Innovation Challenge</h3>
+            <p class="cert__org">COMPFEST 18</p>
+          </div>
+        </li>
+        <li class="cert" data-cat="comp" data-full="assets/img/certs/ifest.webp">
+          <button class="cert__media" type="button" data-cert aria-label="View certificate"><img src="assets/img/certs/ifest-sm.webp" alt="" width="640" height="452" loading="lazy" decoding="async"></button>
+          <div class="cert__body">
+            <p class="cert__meta"><span class="cert__kind" data-i18n="k.comp">Competition</span><span>2026</span></p>
+            <h3 class="cert__title">Hackathon IFEST 2026</h3>
+            <p class="cert__org">Informatics Festival · UNPAD</p>
+          </div>
+        </li>
+        <li class="cert" data-cat="comp" data-full="assets/img/certs/techfest.webp">
+          <button class="cert__media" type="button" data-cert aria-label="View certificate"><img src="assets/img/certs/techfest-sm.webp" alt="" width="640" height="452" loading="lazy" decoding="async"></button>
+          <div class="cert__body">
+            <p class="cert__meta"><span class="cert__kind" data-i18n="k.comp">Competition</span><span>2026</span></p>
+            <h3 class="cert__title">Data Analytics Competition</h3>
+            <p class="cert__org">TECHFEST 2026 · HIMTI BINUS</p>
+          </div>
+        </li>
+        <li class="cert" data-cat="ws" data-full="assets/img/certs/hishot-2.webp">
+          <button class="cert__media" type="button" data-cert aria-label="View certificate"><img src="assets/img/certs/hishot-2-sm.webp" alt="" width="640" height="360" loading="lazy" decoding="async"></button>
+          <div class="cert__body">
+            <p class="cert__meta"><span class="cert__kind" data-i18n="k.ws">Workshop</span><span data-i18n="d.h2">Aug 10, 2026</span></p>
+            <h3 class="cert__title">Modern AI Deployment: Build &amp; Deploy ML Models on Cloud</h3>
+            <p class="cert__org">HISHOT 2026 · HIMTI BINUS</p>
+          </div>
+        </li>
+        <li class="cert" data-cat="ws" data-full="assets/img/certs/hishot-1.webp">
+          <button class="cert__media" type="button" data-cert aria-label="View certificate"><img src="assets/img/certs/hishot-1-sm.webp" alt="" width="640" height="360" loading="lazy" decoding="async"></button>
+          <div class="cert__body">
+            <p class="cert__meta"><span class="cert__kind" data-i18n="k.ws">Workshop</span><span data-i18n="d.h1">Jul 27, 2026</span></p>
+            <h3 class="cert__title">Defending the Sky: AI-Driven Cloud Security &amp; Leaky Buckets</h3>
+            <p class="cert__org">HISHOT 2026 · HIMTI BINUS</p>
+          </div>
+        </li>
+        <li class="cert" data-cat="ws" data-full="assets/img/certs/bslc.webp">
+          <button class="cert__media" type="button" data-cert aria-label="View certificate"><img src="assets/img/certs/bslc-sm.webp" alt="" width="640" height="452" loading="lazy" decoding="async"></button>
+          <div class="cert__body">
+            <p class="cert__meta"><span class="cert__kind" data-i18n="k.ws">Workshop</span><span data-i18n="d.bs">Oct 24 – 26, 2025</span></p>
+            <h3 class="cert__title">Career Preparation 2025 (COMPASS)</h3>
+            <p class="cert__org">BSLC · BINUS University</p>
+          </div>
+        </li>
+        <li class="cert" data-cat="vol" data-full="assets/img/certs/vol-wreda.webp">
+          <button class="cert__media" type="button" data-cert aria-label="View certificate"><img src="assets/img/certs/vol-wreda-sm.webp" alt="" width="640" height="451" loading="lazy" decoding="async"></button>
+          <div class="cert__body">
+            <p class="cert__meta"><span class="cert__kind" data-i18n="k.vol">Volunteer</span><span data-i18n="d.vw">Aug 2, 2026</span></p>
+            <h3 class="cert__title" data-i18n="ct.vw">Playing with the elderly at Panti Wreda Griya Nugraha</h3>
+            <p class="cert__org">Voluntiiran Lampung</p>
+          </div>
+        </li>
+        <li class="cert" data-cat="vol" data-full="assets/img/certs/vol-asuhan.webp">
+          <button class="cert__media" type="button" data-cert aria-label="View certificate"><img src="assets/img/certs/vol-asuhan-sm.webp" alt="" width="640" height="452" loading="lazy" decoding="async"></button>
+          <div class="cert__body">
+            <p class="cert__meta"><span class="cert__kind" data-i18n="k.vol">Volunteer</span><span data-i18n="d.va">Jul 12, 2026</span></p>
+            <h3 class="cert__title" data-i18n="ct.va">Painting piggy banks with the children of Panti Asuhan Al-Husna</h3>
+            <p class="cert__org">Voluntiiran Lampung</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
   <!-- ============ CONTACT ============ -->
   <section class="contact" id="contact" aria-labelledby="contact-title">
     <div class="wrap contact__inner">
@@ -402,7 +492,7 @@ Choose menu: <span class="caret"></span></pre>
   </div>
 </footer>
 
-<dialog class="gallery" id="gallery" aria-label="Project gallery">
+<dialog class="gallery" id="gallery" aria-label="Gallery">
   <div class="gallery__top">
     <p id="gallery-cap" class="gallery__cap"></p>
     <button class="gallery__btn" type="button" data-close aria-label="Close"><svg aria-hidden="true"><use href="#i-close"/></svg></button>

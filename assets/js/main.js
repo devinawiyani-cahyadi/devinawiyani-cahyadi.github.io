@@ -10,7 +10,7 @@
   const ID = {
     "skip": "Langsung ke karya",
     "nav.about": "Tentang", "nav.work": "Karya", "nav.contact": "Kontak",
-    "hero.line": "Mahasiswi Computer Science sekaligus Content Creator di BINUS University.",
+    "hero.line": "Mahasiswi Computer Science di BINUS University yang juga aktif sebagai Content Creator. Memiliki ketertarikan dalam pemrograman, struktur data, database, pengembangan web, serta UI/UX Design.",
     "hero.cta": "Lihat karya saya", "hero.talk": "Hubungi saya",
     "st.creator": "Content Creator @ BINUS", "st.c": "C & Struktur Data",
     "about.title": "Halo, saya Devina.",
@@ -77,7 +77,6 @@
   }
   setTheme(document.documentElement.dataset.theme === "dark" ? "dark" : "light", false);
   toggle.addEventListener("click", () => setTheme(document.documentElement.dataset.theme === "dark" ? "light" : "dark", true));
-  matchMedia("(prefers-color-scheme: dark)").addEventListener("change", e => { if (!store.get("theme")) setTheme(e.matches ? "dark" : "light", false); });
 
   /* ---------------- nav ---------------- */
   const nav = $("#nav");

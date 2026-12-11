@@ -13,7 +13,7 @@
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <script>
   try {
-    var t = localStorage.getItem("theme") || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+    var t = localStorage.getItem("theme") || "light";
     document.documentElement.dataset.theme = t;
   } catch (e) {}
 </script>
@@ -81,7 +81,7 @@
         <span class="hero__first">Devina</span>
         <span class="hero__rest">Wiyani Cahyadi</span>
       </h1>
-      <p class="hero__line" data-i18n="hero.line">Computer Science student and Content Creator at BINUS University.</p>
+      <p class="hero__line" data-i18n="hero.line">A Computer Science student at BINUS University who is also active as a Content Creator. Interested in programming, data structures, databases, web development and UI/UX design.</p>
       <div class="hero__actions">
         <a class="btn btn--solid" href="#work"><span data-i18n="hero.cta">View my work</span><svg aria-hidden="true"><use href="#i-down"/></svg></a>
         <a class="btn btn--line" href="#contact"><span data-i18n="hero.talk">Contact me</span><svg aria-hidden="true"><use href="#i-arrow"/></svg></a>

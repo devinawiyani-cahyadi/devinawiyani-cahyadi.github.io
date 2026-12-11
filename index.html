@@ -1,245 +1,362 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-palette="navy">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Devina Wiyani Cahyadi · Portfolio</title>
-<meta name="description" content="Devina Wiyani Cahyadi, Computer Science student at BINUS University and content creator at BINUS. Web apps, interface design, and UX prototypes.">
+<meta name="description" content="Devina Wiyani Cahyadi: Computer Science student and Content Creator at BINUS University. C programming, data structures, web apps and UI/UX.">
 <meta property="og:title" content="Devina Wiyani Cahyadi · Portfolio">
-<meta property="og:description" content="Computer Science student at BINUS University and content creator at BINUS. Web apps, interface design, and UX prototypes.">
+<meta property="og:description" content="Computer Science student and Content Creator at BINUS University. C, data structures, web apps and UI/UX.">
 <meta property="og:type" content="website">
-<meta property="og:image" content="assets/img/devina.webp">
-<meta name="theme-color" content="#141211">
+<meta property="og:image" content="https://devinawiyani-cahyadi.github.io/assets/img/devina.webp">
+<meta name="theme-color" content="#0d1b33">
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<script>
+  try { var p = localStorage.getItem("palette"); if (p) document.documentElement.dataset.palette = p; } catch (e) {}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=Hanken+Grotesk:ital,wght@0,400..700;1,400&family=JetBrains+Mono:wght@500&family=Permanent+Marker&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Geist:wght@300..700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <defs>
-    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
-    <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
-    <symbol id="i-out" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
-    <symbol id="i-play" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M10 8.8v6.4l5.2-3.2z" fill="currentColor"/></symbol>
-    <symbol id="i-code" viewBox="0 0 24 24"><path d="M8.5 7 3.5 12l5 5M15.5 7l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
-    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m4 7 8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
-    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M5 15V5a1 1 0 0 1 1-1h9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-arrow-l" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-out" viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M10 8.8v6.4l5.2-3.2z" fill="currentColor"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="M8.5 7 3.5 12l5 5M15.5 7l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="m4 7.5 8 5.5 8-5.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M5 15V6a2 2 0 0 1 2-2h8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
     <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
-    <symbol id="i-ig" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor"/></symbol>
-    <symbol id="i-gh" viewBox="0 0 24 24"><path d="M9 19c-4 1.3-4-2-5.6-2.5M14.6 21v-3.4c0-1 .1-1.4-.5-2 2.8-.3 5.4-1.4 5.4-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1-.3-3.4 1.3a11.6 11.6 0 0 0-6 0C6.4 2.9 5.4 3.2 5.4 3.2a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.6c0 4.6 2.7 5.7 5.4 6-.6.6-.6 1.2-.5 2V21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
-    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
-    <symbol id="i-zoom" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m15.5 15.5 5 5M10.5 7.5v6M7.5 10.5h6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="i-ig" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor"/></symbol>
+    <symbol id="i-gh" viewBox="0 0 24 24"><path d="M9 19c-4 1.3-4-2-5.6-2.5M14.6 21v-3.4c0-1 .1-1.4-.5-2 2.8-.3 5.4-1.4 5.4-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1-.3-3.4 1.3a11.6 11.6 0 0 0-6 0C6.4 2.9 5.4 3.2 5.4 3.2a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.6c0 4.6 2.7 5.7 5.4 6-.6.6-.6 1.2-.5 2V21" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+    <symbol id="i-images" viewBox="0 0 24 24"><rect x="3" y="6" width="14" height="14" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M7 3h11a3 3 0 0 1 3 3v11" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="m3.5 17 4-4 3 3 2-2 4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 2c.6 5.4 4.6 9.4 10 10-5.4.6-9.4 4.6-10 10-.6-5.4-4.6-9.4-10-10 5.4-.6 9.4-4.6 10-10Z" fill="currentColor"/></symbol>
+    <symbol id="i-cam" viewBox="0 0 24 24"><path d="M4 8a2 2 0 0 1 2-2h2l1.5-2h5L16 6h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><circle cx="12" cy="12.5" r="3.5" fill="none" stroke="currentColor" stroke-width="1.7"/></symbol>
+    <symbol id="i-tree" viewBox="0 0 24 24"><circle cx="12" cy="5" r="2.3" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="6" cy="17" r="2.3" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="18" cy="17" r="2.3" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M10.7 6.9 7.2 15M13.3 6.9l3.5 8.1" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5 9-5Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="m3 12.5 9 5 9-5M3 16.5l9 5 9-5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+    <symbol id="i-pen" viewBox="0 0 24 24"><path d="M4 20l1-4L16 5l3 3L8 19l-4 1Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="m14 7 3 3" fill="none" stroke="currentColor" stroke-width="1.7"/></symbol>
   </defs>
 </svg>
 
 <a class="skip" href="#work" data-i18n="skip">Skip to work</a>
 
 <header class="nav" id="nav">
-  <a class="nav__mark" href="#top" aria-label="Devina Wiyani Cahyadi, back to top">Devina<span>W.C.</span></a>
+  <a class="nav__mark" href="#top" aria-label="Devina, back to top">devina<span>.</span></a>
   <nav aria-label="Main">
     <ul class="nav__links">
-      <li><a href="#work" data-i18n="nav.work">Work</a></li>
       <li><a href="#about" data-i18n="nav.about">About</a></li>
+      <li><a href="#work" data-i18n="nav.work">Work</a></li>
       <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
     </ul>
   </nav>
-  <div class="lang" role="group" aria-label="Language">
-    <button type="button" data-lang="en" aria-pressed="true">EN</button>
-    <button type="button" data-lang="id" aria-pressed="false">ID</button>
+  <div class="nav__tools">
+    <div class="palette" role="radiogroup" aria-label="Colour palette">
+      <button type="button" role="radio" data-palette="navy" aria-checked="true" title="Navy &amp; Gold"><span class="sw sw--navy"></span><span class="sr" >Navy &amp; Gold</span></button>
+      <button type="button" role="radio" data-palette="sky" aria-checked="false" title="Baby Blue &amp; Mocha"><span class="sw sw--sky"></span><span class="sr">Baby Blue &amp; Mocha</span></button>
+      <button type="button" role="radio" data-palette="blush" aria-checked="false" title="Blush &amp; Cocoa"><span class="sw sw--blush"></span><span class="sr">Blush &amp; Cocoa</span></button>
+    </div>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-lang="en" aria-pressed="true">EN</button>
+      <button type="button" data-lang="id" aria-pressed="false">ID</button>
+    </div>
   </div>
 </header>
 
 <main id="top">
 
-  <!-- ============ HERO: the studio ============ -->
+  <!-- ============ HERO ============ -->
   <section class="hero" aria-labelledby="hero-name">
-    <div class="hero__light" aria-hidden="true"></div>
-
-    <div class="hero__text">
+    <div class="hero__copy">
       <h1 id="hero-name" class="hero__name">
         <span class="hero__first">Devina</span>
         <span class="hero__rest">Wiyani Cahyadi</span>
       </h1>
-      <p class="hero__line" data-i18n="hero.line">I build web apps, design the screens people tap through, and make content at BINUS.</p>
+      <p class="hero__line" data-i18n="hero.line">Computer Science student and Content Creator at BINUS University. I write solid C, think in data structures, and ship web apps that look as good as they work.</p>
       <div class="hero__actions">
-        <a class="btn btn--light" href="#work"><span data-i18n="hero.cta">See the work</span><svg aria-hidden="true"><use href="#i-down"/></svg></a>
-        <a class="btn btn--ghost" href="mailto:wiyanidevina@gmail.com"><svg aria-hidden="true"><use href="#i-mail"/></svg><span data-i18n="hero.mail">Email me</span></a>
+        <a class="btn btn--solid" href="#work"><span data-i18n="hero.cta">View my work</span><svg aria-hidden="true"><use href="#i-down"/></svg></a>
+        <a class="btn btn--line" href="#contact"><span data-i18n="hero.talk">Let's talk</span><svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
       </div>
     </div>
 
-    <figure class="hero__portrait">
-      <img src="assets/img/devina.webp" width="1200" height="1500" alt="Portrait of Devina in a white shirt against a dark studio backdrop" fetchpriority="high">
-      <figcaption class="hero__note" aria-hidden="true">
-        <span data-i18n="hero.note">that's me!</span>
-        <svg viewBox="0 0 120 70" class="hero__note-arrow"><path d="M110 8C92 30 70 44 22 52M22 52l14-14M22 52l17 9" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      </figcaption>
+    <figure class="hero__art">
+      <div class="arch">
+        <img src="assets/img/devina.webp" width="1200" height="1500" alt="Portrait of Devina Wiyani Cahyadi in a white shirt" fetchpriority="high">
+      </div>
+      <span class="sticker sticker--a"><svg aria-hidden="true"><use href="#i-cam"/></svg><span data-i18n="st.creator">Content Creator @ BINUS</span></span>
+      <span class="sticker sticker--b"><svg aria-hidden="true"><use href="#i-tree"/></svg><span data-i18n="st.c">C &amp; Data Structures</span></span>
+      <span class="sticker sticker--c"><svg aria-hidden="true"><use href="#i-spark"/></svg>Binusian 2029</span>
     </figure>
-
-    <p class="edgeprint hero__edge" aria-hidden="true">
-      <span>COMPUTER SCIENCE</span><span>▸</span><span>BINUS UNIVERSITY</span><span>▸</span><span>BINUSIAN 2029</span><span>▸</span><span>ALAM SUTERA</span>
-    </p>
   </section>
 
-  <!-- ============ WORK: the contact sheet ============ -->
-  <section class="sheet" id="work" aria-labelledby="work-title" data-theme="paper">
-    <div class="wrap">
-      <div class="sheet__head">
-        <h2 id="work-title" class="h2" data-i18n="work.title">Selected work</h2>
-        <p class="sheet__intro" data-i18n="work.intro">Five projects, three frames each, printed straight from the live sites. Hover a frame to look closer, or tap it to enlarge.</p>
-      </div>
-
-      <!-- Project 1 -->
-      <article class="roll" aria-labelledby="p1">
-        <div class="strip" data-roll="FRESHRETAIL" data-start="1">
-          <button class="frame" type="button" data-full="assets/img/freshretail-1.webp"><img src="assets/img/freshretail-1.webp" width="1440" height="900" loading="lazy" alt="FreshRetail dashboard with sidebar menu, sales summary cards and alerts panel"><span class="frame__cap" data-i18n="p1.f1">Dashboard</span></button>
-          <button class="frame" type="button" data-full="assets/img/freshretail-2.webp"><img src="assets/img/freshretail-2.webp" width="1440" height="900" loading="lazy" alt="Line charts comparing actual sales with the model forecast over the test week"><span class="frame__cap" data-i18n="p1.f2">Forecast vs. actual, test week</span></button>
-          <button class="frame" type="button" data-full="assets/img/freshretail-3.webp"><img src="assets/img/freshretail-3.webp" width="1440" height="900" loading="lazy" alt="Chart simulating daily orders under four restocking policies"><span class="frame__cap" data-i18n="p1.f3">Restock policy simulation</span></button>
-        </div>
-        <div class="roll__body">
-          <h3 id="p1" class="roll__title">FreshRetail</h3>
-          <div class="roll__text">
-            <p class="roll__lede" data-i18n="p1.lede">Stock forecasting for fresh-product retail, powered by machine learning.</p>
-            <p data-i18n="p1.desc">Enter or upload a store's sales history and FreshRetail forecasts demand for each product, recommends how much to restock, and raises alerts before the shelf runs out. The offline model, an ensemble of LightGBM and CatBoost trained on the FreshRetailNet-50K dataset, reached a WAPE of 27.55%, better than the best result in the dataset's own paper (29.02%). The web version runs entirely in the browser through Pyodide, no server needed.</p>
-            <ul class="stack" aria-label="Tech stack"><li>Python</li><li>Flask</li><li>LightGBM</li><li>CatBoost</li><li>XGBoost</li><li>scikit-learn</li><li>pandas</li><li>SQLite</li><li>Pyodide</li><li>Chart.js</li><li>Bootstrap</li></ul>
-            <ul class="links">
-              <li><a href="https://devinawiyani-cahyadi.github.io/freshretail-app/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-out"/></svg><span data-i18n="l.app">Open the app</span></a></li>
-              <li><a href="https://youtu.be/6UGoad4a9ZU" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-play"/></svg><span data-i18n="l.video">Demo video</span></a></li>
-              <li><a href="https://github.com/devinawiyani-cahyadi/freshretail-app" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-code"/></svg><span data-i18n="l.code">Source code</span></a></li>
-            </ul>
-          </div>
-        </div>
-      </article>
-
-      <!-- Project 2 -->
-      <article class="roll" aria-labelledby="p2">
-        <div class="strip" data-roll="COFFEE SHOP" data-start="4">
-          <button class="frame" type="button" data-full="assets/img/coffee-1.webp"><img src="assets/img/coffee-1.webp" width="1440" height="900" loading="lazy" alt="Coffee shop management dashboard showing revenue, cups sold, transactions and store count"><span class="frame__cap" data-i18n="p2.f1">Dashboard</span></button>
-          <button class="frame" type="button" data-full="assets/img/coffee-2.webp"><img src="assets/img/coffee-2.webp" width="1440" height="900" loading="lazy" alt="Business analytics page with brand market comparison and competitor density"><span class="frame__cap" data-i18n="p2.f2">Business analytics</span></button>
-          <button class="frame" type="button" data-full="assets/img/coffee-3.webp"><img src="assets/img/coffee-3.webp" width="1440" height="900" loading="lazy" alt="Transaction management table with edit and delete actions"><span class="frame__cap" data-i18n="p2.f3">Transactions (CRUD)</span></button>
-        </div>
-        <div class="roll__body">
-          <h3 id="p2" class="roll__title">Coffee Shop Management</h3>
-          <div class="roll__text">
-            <p class="roll__lede" data-i18n="p2.lede">A business database for coffee shop chains, from master data to daily sales.</p>
-            <p data-i18n="p2.desc">Manage brands, cities, stores, products and daily transactions from one dashboard. Every add, edit and delete is written straight to the MySQL database, with foreign-key protection so related records never break. IDs are generated by the system, revenue is calculated for each transaction, and the analytics page compares brands, stores and competitors. Transactions export to CSV.</p>
-            <ul class="stack" aria-label="Tech stack"><li>PHP 8 (PDO)</li><li>MySQL</li><li>JavaScript</li><li>HTML</li><li>CSS</li></ul>
-            <ul class="links">
-              <li><a href="https://coffeeshopmanagement.infinityfreeapp.com/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-out"/></svg><span data-i18n="l.live">Live site (MySQL)</span></a></li>
-              <li><a href="https://devinawiyani-cahyadi.github.io/coffee-shop-management/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-out"/></svg><span data-i18n="l.static">Browser demo</span></a></li>
-              <li><a href="https://youtu.be/0j3tk2FAHFU" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-play"/></svg><span data-i18n="l.video">Demo video</span></a></li>
-              <li><a href="https://github.com/devinawiyani-cahyadi/coffee-shop-management" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-code"/></svg><span data-i18n="l.code">Source code</span></a></li>
-            </ul>
-          </div>
-        </div>
-      </article>
-
-      <!-- Project 3 -->
-      <article class="roll" aria-labelledby="p3">
-        <div class="strip" data-roll="MYAYODA" data-start="7">
-          <button class="frame" type="button" data-full="assets/img/myayoda-1.webp"><img src="assets/img/myayoda-1.webp" width="1440" height="900" loading="lazy" alt="MyAyoda home page: Wellness Refined, with a Book Now button over a clinic photo"><span class="frame__cap" data-i18n="p3.f1">Home (high fidelity)</span></button>
-          <button class="frame" type="button" data-full="assets/img/myayoda-2.webp"><img src="assets/img/myayoda-2.webp" width="1440" height="900" loading="lazy" alt="Appointment booking page with a month calendar"><span class="frame__cap" data-i18n="p3.f2">Booking calendar</span></button>
-          <button class="frame" type="button" data-full="assets/img/myayoda-3.webp"><img src="assets/img/myayoda-3.webp" width="1440" height="900" loading="lazy" alt="Grey low-fidelity wireframe of the MyAyoda home and booking layout"><span class="frame__cap" data-i18n="p3.f3">Low-fidelity wireframe</span></button>
-        </div>
-        <div class="roll__body">
-          <h3 id="p3" class="roll__title">MyAyoda</h3>
-          <div class="roll__text">
-            <p class="roll__lede" data-i18n="p3.lede">Online appointment booking for a wellness clinic in Alam Sutera.</p>
-            <p data-i18n="p3.desc">Patients pick a date and a time slot on the calendar, confirm, and receive a medical ticket with a QR code, a booking reminder and a list of upcoming visits under My Schedule, then rate the experience. The project runs the full path from a low-fidelity wireframe to a high-fidelity web prototype that actually works.</p>
-            <ul class="stack" aria-label="Tech stack"><li>HTML</li><li>Tailwind CSS</li><li>JavaScript</li><li>QRCode.js</li><li>Font Awesome</li><li>Google Maps embed</li></ul>
-            <ul class="links">
-              <li><a href="https://devinawiyani-cahyadi.github.io/MyAyoda/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-out"/></svg><span data-i18n="l.proto">Try the prototype</span></a></li>
-              <li><a href="https://youtu.be/6uzwXaMGJqY" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-play"/></svg><span data-i18n="l.video">Demo video</span></a></li>
-              <li><a href="https://github.com/devinawiyani-cahyadi/MyAyoda" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-code"/></svg><span data-i18n="l.code">Source code</span></a></li>
-            </ul>
-          </div>
-        </div>
-      </article>
-
-      <!-- Project 4 -->
-      <article class="roll" aria-labelledby="p4">
-        <div class="strip" data-roll="WASTE2FARM" data-start="10">
-          <button class="frame" type="button" data-full="assets/img/waste2farm-1.webp"><img src="assets/img/waste2farm-1.webp" width="1440" height="900" loading="lazy" alt="Waste2Farm case study page: Turning food waste into farm value, with three phone screens"><span class="frame__cap" data-i18n="p4.f1">Case study page</span></button>
-          <button class="frame" type="button" data-full="assets/img/waste2farm-2.webp"><img src="assets/img/waste2farm-2.webp" width="1440" height="900" loading="lazy" alt="Five key app screens: onboarding, welcome, marketplace, orders and profile"><span class="frame__cap" data-i18n="p4.f2">Key app screens</span></button>
-          <button class="frame" type="button" data-full="assets/img/waste2farm-3.webp"><img src="assets/img/waste2farm-3.webp" width="1440" height="900" loading="lazy" alt="Problem cards and the two-sided marketplace explanation"><span class="frame__cap" data-i18n="p4.f3">Problem and solution</span></button>
-        </div>
-        <div class="roll__body">
-          <h3 id="p4" class="roll__title">Waste2Farm</h3>
-          <div class="roll__text">
-            <p class="roll__lede" data-i18n="p4.lede">A marketplace app concept that turns food waste into farm value.</p>
-            <p data-i18n="p4.desc">Bakeries, canteens, restaurants and markets throw away organic waste every day, while farmers pay for chemical fertiliser. Waste2Farm connects the two: producers list compostable waste by weight and price per kilo, and farmers browse by category, distance and rating, order, pay and track the delivery. Designed in Figma through a design-thinking process, from empathize to test, and presented as an interactive case-study page.</p>
-            <ul class="stack" aria-label="Tech stack"><li>Figma</li><li>UX research</li><li>Prototyping</li><li>HTML</li><li>CSS</li></ul>
-            <ul class="links">
-              <li><a href="https://devinawiyani-cahyadi.github.io/waste2farm-ux-case-study/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-out"/></svg><span data-i18n="l.case">Case study</span></a></li>
-              <li><a href="https://www.figma.com/proto/YiGStWfQbRmKF8l5YQ3eGP/Untitled?node-id=0-1" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-out"/></svg><span data-i18n="l.figma">Figma prototype</span></a></li>
-              <li><a href="https://youtu.be/8kKX7fVI3A8" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-play"/></svg><span data-i18n="l.video">Demo video</span></a></li>
-              <li><a href="https://github.com/devinawiyani-cahyadi/waste2farm-ux-case-study" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-code"/></svg><span data-i18n="l.code">Source code</span></a></li>
-            </ul>
-          </div>
-        </div>
-      </article>
-
-      <!-- Project 5 -->
-      <article class="roll" aria-labelledby="p5">
-        <div class="strip" data-roll="ENVISION" data-start="13">
-          <button class="frame" type="button" data-full="assets/img/envision-1.webp"><img src="assets/img/envision-1.webp" width="1440" height="900" loading="lazy" alt="eNVision home page: See the World in Style, with three featured frames"><span class="frame__cap" data-i18n="p5.f1">Home</span></button>
-          <button class="frame" type="button" data-full="assets/img/envision-2.webp"><img src="assets/img/envision-2.webp" width="1440" height="900" loading="lazy" alt="Frame collection page with eyewear product cards"><span class="frame__cap" data-i18n="p5.f2">Frame collection</span></button>
-          <button class="frame" type="button" data-full="assets/img/envision-3.webp"><img src="assets/img/envision-3.webp" width="1440" height="900" loading="lazy" alt="Order form with a live order summary panel"><span class="frame__cap" data-i18n="p5.f3">Order form</span></button>
-        </div>
-        <div class="roll__body">
-          <h3 id="p5" class="roll__title">eNVision</h3>
-          <div class="roll__text">
-            <p class="roll__lede" data-i18n="p5.lede">An eyewear store website, designed in Figma, then built by hand.</p>
-            <p data-i18n="p5.desc">Five pages for an eyewear brand: home, a frame collection, a loyalty program with four member tiers, an about page and an order form. As visitors choose a frame, a service and add-ons, the order summary and total update on the spot.</p>
-            <ul class="stack" aria-label="Tech stack"><li>Figma</li><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
-            <ul class="links">
-              <li><a href="https://devinawiyani-cahyadi.github.io/envision-hci-aol/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-out"/></svg><span data-i18n="l.site">Visit the site</span></a></li>
-              <li><a href="https://youtu.be/lWWDeDY7Ogg" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-play"/></svg><span data-i18n="l.video">Demo video</span></a></li>
-              <li><a href="https://github.com/devinawiyani-cahyadi/envision-hci-aol" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-code"/></svg><span data-i18n="l.code">Source code</span></a></li>
-            </ul>
-          </div>
-        </div>
-      </article>
-
-      <p class="sheet__more"><a href="https://github.com/devinawiyani-cahyadi" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-gh"/></svg><span data-i18n="work.more">More on GitHub</span><svg aria-hidden="true"><use href="#i-arrow"/></svg></a></p>
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track">
+      <span>C Programming</span><svg><use href="#i-spark"/></svg>
+      <span>Data Structures</span><svg><use href="#i-spark"/></svg>
+      <span>Web Development</span><svg><use href="#i-spark"/></svg>
+      <span>UI/UX Design</span><svg><use href="#i-spark"/></svg>
+      <span>Machine Learning</span><svg><use href="#i-spark"/></svg>
+      <span>Content Creation</span><svg><use href="#i-spark"/></svg>
+      <span>C Programming</span><svg><use href="#i-spark"/></svg>
+      <span>Data Structures</span><svg><use href="#i-spark"/></svg>
+      <span>Web Development</span><svg><use href="#i-spark"/></svg>
+      <span>UI/UX Design</span><svg><use href="#i-spark"/></svg>
+      <span>Machine Learning</span><svg><use href="#i-spark"/></svg>
+      <span>Content Creation</span><svg><use href="#i-spark"/></svg>
     </div>
-  </section>
+  </div>
 
   <!-- ============ ABOUT ============ -->
   <section class="about" id="about" aria-labelledby="about-title">
     <div class="wrap about__grid">
-      <h2 id="about-title" class="h2 about__title" data-i18n="about.title">Between code and camera</h2>
+      <h2 id="about-title" class="h2" data-i18n="about.title">An engineer's mind, a creator's eye.</h2>
       <div class="about__body">
-        <p class="about__big" data-i18n="about.p1">I'm Devina, a third-semester Computer Science student at BINUS University. Outside class I work as a content creator at BINUS, so my days move between a code editor and a camera roll.</p>
-        <p data-i18n="about.p2">Both jobs ask the same question: will the person on the other side get it? That's why my projects go past "it runs". A forecasting app should explain what to restock, a booking flow should feel calm, and a prototype should be easy to tap through. I enjoy taking an idea from a rough wireframe all the way to something people can actually open and use.</p>
+        <p class="about__lead" data-i18n="about.p1">I'm Devina, a third-semester Computer Science student at BINUS University. My foundation is C: I've written programs that load thousands of records into structs, sort and search them by hand, and store a whole dictionary in a Trie I built from scratch.</p>
+        <p data-i18n="about.p2">From there I keep moving up the stack: machine-learning forecasting in Python, database-driven dashboards in PHP and MySQL, and interfaces designed in Figma before a single line of code. Creating content taught me that great work has to click in seconds, and I bring that same instinct to every app I build.</p>
       </div>
-      <dl class="facts">
-        <div><dt data-i18n="about.k1">Studying</dt><dd data-i18n="about.v1">Computer Science, BINUS University</dd></div>
-        <div><dt data-i18n="about.k2">Class of</dt><dd>Binusian 2029</dd></div>
-        <div><dt data-i18n="about.k3">Working as</dt><dd data-i18n="about.v3">Content creator at BINUS</dd></div>
-        <div><dt data-i18n="about.k4">Based in</dt><dd>Alam Sutera, Tangerang</dd></div>
-      </dl>
+    </div>
+
+    <div class="wrap">
+      <ul class="strengths">
+        <li>
+          <svg aria-hidden="true"><use href="#i-tree"/></svg>
+          <h3 data-i18n="s1.t">Strong fundamentals</h3>
+          <p data-i18n="s1.d">C programming and data structures: Tries, structs, recursion, sorting, searching and dynamic memory with malloc.</p>
+        </li>
+        <li>
+          <svg aria-hidden="true"><use href="#i-layers"/></svg>
+          <h3 data-i18n="s2.t">Full-stack builds</h3>
+          <p data-i18n="s2.d">Python and Flask, PHP and MySQL, JavaScript, and machine-learning models that turn sales history into restock decisions.</p>
+        </li>
+        <li>
+          <svg aria-hidden="true"><use href="#i-pen"/></svg>
+          <h3 data-i18n="s3.t">Design &amp; storytelling</h3>
+          <p data-i18n="s3.d">Figma prototypes, UX case studies, and a content creator's sense for what makes people stop and look.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ CREATOR ============ -->
+  <section class="creator" aria-labelledby="creator-title">
+    <div class="wrap creator__inner">
+      <svg class="creator__icon" aria-hidden="true"><use href="#i-cam"/></svg>
+      <h2 id="creator-title" class="creator__title" data-i18n="cr.title">Content Creator at BINUS University.</h2>
+      <p class="creator__text" data-i18n="cr.text">Beyond the code, I create content for BINUS University, turning campus moments into posts people actually stop scrolling for. It's where I sharpened the skills every product needs: clarity, timing, and knowing exactly who you're talking to.</p>
+      <a class="btn btn--line" href="https://www.instagram.com/devinawiyanii/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-ig"/></svg><span>@devinawiyanii</span></a>
+    </div>
+  </section>
+
+  <!-- ============ WORK ============ -->
+  <section class="work" id="work" aria-labelledby="work-title">
+    <div class="wrap">
+      <div class="work__head">
+        <h2 id="work-title" class="h2" data-i18n="work.title">Selected work</h2>
+        <div class="filters" role="group" aria-label="Filter projects">
+          <button type="button" data-filter="all" aria-pressed="true"><span data-i18n="f.all">All</span> <sup>7</sup></button>
+          <button type="button" data-filter="web" aria-pressed="false"><span data-i18n="f.web">Web apps</span> <sup>3</sup></button>
+          <button type="button" data-filter="ux" aria-pressed="false"><span>UI/UX</span> <sup>2</sup></button>
+          <button type="button" data-filter="c" aria-pressed="false"><span data-i18n="f.c">C &amp; Data Structures</span> <sup>2</sup></button>
+        </div>
+      </div>
+
+      <div class="grid">
+
+        <!-- FreshRetail -->
+        <article class="card card--wide" data-cat="web" aria-labelledby="p1">
+          <button class="card__media" type="button" data-gallery="freshretail" aria-label="Open FreshRetail gallery, 3 images">
+            <img src="assets/img/freshretail-2.webp" width="1440" height="900" loading="lazy" alt="Charts comparing actual sales with FreshRetail's forecast over the test week">
+            <span class="card__count"><svg aria-hidden="true"><use href="#i-images"/></svg>3</span>
+          </button>
+          <div class="card__body">
+            <ul class="tags"><li data-i18n="t.web">Web app</li><li>Machine Learning</li></ul>
+            <h3 id="p1" class="card__title">FreshRetail</h3>
+            <p class="card__lede" data-i18n="p1.lede">Smart stock forecasting for fresh-product retail.</p>
+            <p class="card__desc" data-i18n="p1.desc">Upload a store's sales history and FreshRetail predicts demand for every product, recommends how much to restock, and sends alerts before shelves run empty. Its LightGBM and CatBoost ensemble, trained on the FreshRetailNet-50K dataset, reached a WAPE of 27.55%, beating the best result in the dataset's own research paper (29.02%). The web version runs fully in the browser with Pyodide.</p>
+            <ul class="stack"><li>Python</li><li>Flask</li><li>LightGBM</li><li>CatBoost</li><li>XGBoost</li><li>scikit-learn</li><li>pandas</li><li>SQLite</li><li>Pyodide</li><li>Chart.js</li></ul>
+            <ul class="links">
+              <li><a href="https://devinawiyani-cahyadi.github.io/freshretail-app/" target="_blank" rel="noopener"><span data-i18n="l.app">Open the app</span><svg aria-hidden="true"><use href="#i-out"/></svg></a></li>
+              <li><a href="https://youtu.be/6UGoad4a9ZU" target="_blank" rel="noopener"><span data-i18n="l.video">Demo video</span><svg aria-hidden="true"><use href="#i-play"/></svg></a></li>
+              <li><a href="https://github.com/devinawiyani-cahyadi/freshretail-app" target="_blank" rel="noopener"><span data-i18n="l.code">Source code</span><svg aria-hidden="true"><use href="#i-code"/></svg></a></li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Coffee -->
+        <article class="card" data-cat="web" aria-labelledby="p2">
+          <button class="card__media" type="button" data-gallery="coffee" aria-label="Open Coffee Shop Management gallery, 3 images">
+            <img src="assets/img/coffee-1.webp" width="1440" height="900" loading="lazy" alt="Coffee shop management dashboard with revenue, cups sold and store count">
+            <span class="card__count"><svg aria-hidden="true"><use href="#i-images"/></svg>3</span>
+          </button>
+          <div class="card__body">
+            <ul class="tags"><li data-i18n="t.web">Web app</li><li>Database</li></ul>
+            <h3 id="p2" class="card__title">Coffee Shop Management</h3>
+            <p class="card__lede" data-i18n="p2.lede">One dashboard to run a whole coffee shop chain.</p>
+            <p class="card__desc" data-i18n="p2.desc">Manage brands, cities, stores, products and daily transactions in one place. Every create, update and delete goes straight to MySQL, with foreign-key protection that keeps related data intact. IDs are generated automatically, revenue is calculated per transaction, and an analytics page compares brands, stores and competitors.</p>
+            <ul class="stack"><li>PHP 8 (PDO)</li><li>MySQL</li><li>JavaScript</li><li>HTML</li><li>CSS</li></ul>
+            <ul class="links">
+              <li><a href="https://coffeeshopmanagement.infinityfreeapp.com/" target="_blank" rel="noopener"><span data-i18n="l.live">Live site</span><svg aria-hidden="true"><use href="#i-out"/></svg></a></li>
+              <li><a href="https://youtu.be/0j3tk2FAHFU" target="_blank" rel="noopener"><span data-i18n="l.video">Demo video</span><svg aria-hidden="true"><use href="#i-play"/></svg></a></li>
+              <li><a href="https://github.com/devinawiyani-cahyadi/coffee-shop-management" target="_blank" rel="noopener"><span data-i18n="l.code">Source code</span><svg aria-hidden="true"><use href="#i-code"/></svg></a></li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- MyAyoda -->
+        <article class="card" data-cat="web ux" aria-labelledby="p3">
+          <button class="card__media" type="button" data-gallery="myayoda" aria-label="Open MyAyoda gallery, 3 images">
+            <img src="assets/img/myayoda-1.webp" width="1440" height="900" loading="lazy" alt="MyAyoda home page: Wellness Refined, with a Book Now button">
+            <span class="card__count"><svg aria-hidden="true"><use href="#i-images"/></svg>3</span>
+          </button>
+          <div class="card__body">
+            <ul class="tags"><li data-i18n="t.web">Web app</li><li>UI/UX</li></ul>
+            <h3 id="p3" class="card__title">MyAyoda</h3>
+            <p class="card__lede" data-i18n="p3.lede">Book a clinic appointment in a few calm taps.</p>
+            <p class="card__desc" data-i18n="p3.desc">Patients choose a date and time slot, confirm, and receive a medical ticket with a QR code, a booking reminder and a My Schedule page for upcoming visits, then rate their experience. Taken all the way from a low-fidelity wireframe to a working high-fidelity web prototype.</p>
+            <ul class="stack"><li>HTML</li><li>Tailwind CSS</li><li>JavaScript</li><li>QRCode.js</li><li>Google Maps</li></ul>
+            <ul class="links">
+              <li><a href="https://devinawiyani-cahyadi.github.io/MyAyoda/" target="_blank" rel="noopener"><span data-i18n="l.proto">Try the prototype</span><svg aria-hidden="true"><use href="#i-out"/></svg></a></li>
+              <li><a href="https://youtu.be/6uzwXaMGJqY" target="_blank" rel="noopener"><span data-i18n="l.video">Demo video</span><svg aria-hidden="true"><use href="#i-play"/></svg></a></li>
+              <li><a href="https://github.com/devinawiyani-cahyadi/MyAyoda" target="_blank" rel="noopener"><span data-i18n="l.code">Source code</span><svg aria-hidden="true"><use href="#i-code"/></svg></a></li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Waste2Farm -->
+        <article class="card" data-cat="ux" aria-labelledby="p4">
+          <button class="card__media" type="button" data-gallery="waste2farm" aria-label="Open Waste2Farm gallery, 3 images">
+            <img src="assets/img/waste2farm-1.webp" width="1440" height="900" loading="lazy" alt="Waste2Farm case study: Turning food waste into farm value, with three phone screens">
+            <span class="card__count"><svg aria-hidden="true"><use href="#i-images"/></svg>3</span>
+          </button>
+          <div class="card__body">
+            <ul class="tags"><li>UI/UX</li><li data-i18n="t.mobile">Mobile app concept</li></ul>
+            <h3 id="p4" class="card__title">Waste2Farm</h3>
+            <p class="card__lede" data-i18n="p4.lede">Turning food waste into farm value.</p>
+            <p class="card__desc" data-i18n="p4.desc">A marketplace concept that connects bakeries, canteens, restaurants and markets with farmers who need affordable compost material. Sellers list organic waste by weight and price per kilo; farmers browse by category, distance and rating, then order, pay and track delivery. Designed in Figma through the full design-thinking process.</p>
+            <ul class="stack"><li>Figma</li><li>UX Research</li><li>Prototyping</li><li>HTML</li><li>CSS</li></ul>
+            <ul class="links">
+              <li><a href="https://devinawiyani-cahyadi.github.io/waste2farm-ux-case-study/" target="_blank" rel="noopener"><span data-i18n="l.case">Case study</span><svg aria-hidden="true"><use href="#i-out"/></svg></a></li>
+              <li><a href="https://www.figma.com/proto/YiGStWfQbRmKF8l5YQ3eGP/Untitled?node-id=0-1" target="_blank" rel="noopener"><span data-i18n="l.figma">Figma prototype</span><svg aria-hidden="true"><use href="#i-out"/></svg></a></li>
+              <li><a href="https://youtu.be/8kKX7fVI3A8" target="_blank" rel="noopener"><span data-i18n="l.video">Demo video</span><svg aria-hidden="true"><use href="#i-play"/></svg></a></li>
+              <li><a href="https://github.com/devinawiyani-cahyadi/waste2farm-ux-case-study" target="_blank" rel="noopener"><span data-i18n="l.code">Source code</span><svg aria-hidden="true"><use href="#i-code"/></svg></a></li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- eNVision -->
+        <article class="card" data-cat="web ux" aria-labelledby="p5">
+          <button class="card__media" type="button" data-gallery="envision" aria-label="Open eNVision gallery, 3 images">
+            <img src="assets/img/envision-1.webp" width="1440" height="900" loading="lazy" alt="eNVision home page: See the World in Style, with three featured frames">
+            <span class="card__count"><svg aria-hidden="true"><use href="#i-images"/></svg>3</span>
+          </button>
+          <div class="card__body">
+            <ul class="tags"><li data-i18n="t.site">Website</li><li>UI/UX</li></ul>
+            <h3 id="p5" class="card__title">eNVision</h3>
+            <p class="card__lede" data-i18n="p5.lede">An eyewear boutique, from Figma to code.</p>
+            <p class="card__desc" data-i18n="p5.desc">Five pages for an eyewear brand: home, frame collection, a four-tier loyalty program, about, and an order form whose summary and total update instantly as visitors pick a frame, service and add-ons.</p>
+            <ul class="stack"><li>Figma</li><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+            <ul class="links">
+              <li><a href="https://devinawiyani-cahyadi.github.io/envision-hci-aol/" target="_blank" rel="noopener"><span data-i18n="l.site">Visit the site</span><svg aria-hidden="true"><use href="#i-out"/></svg></a></li>
+              <li><a href="https://youtu.be/lWWDeDY7Ogg" target="_blank" rel="noopener"><span data-i18n="l.video">Demo video</span><svg aria-hidden="true"><use href="#i-play"/></svg></a></li>
+              <li><a href="https://github.com/devinawiyani-cahyadi/envision-hci-aol" target="_blank" rel="noopener"><span data-i18n="l.code">Source code</span><svg aria-hidden="true"><use href="#i-code"/></svg></a></li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Restaurant Data Explorer (C) -->
+        <article class="card" data-cat="c" aria-labelledby="p6">
+          <div class="card__media card__media--code">
+            <div class="term" role="img" aria-label="Excerpt of the C source that reads restaurant.csv into an array of structs, and the program's main menu">
+              <div class="term__bar"><i></i><i></i><i></i><span>restaurant.c</span></div>
+<pre class="term__code"><code><b class="k">struct</b> source {
+    <b class="t">char</b> restaurant[<b class="n">50</b>];
+    <b class="t">char</b> city[<b class="n">50</b>];
+    <b class="t">int</b> cost;  <b class="t">double</b> rate;  <b class="t">int</b> votes;
+};
+<b class="c">// load every row of restaurant.csv</b>
+<b class="k">while</b> (<b class="f">fscanf</b>(fp, <b class="s">"%[^,],%[^,],%d,..."</b>, ...) == <b class="n">8</b>)
+    size++;</code></pre>
+<pre class="term__out">What do you want to do?
+1. Display data    2. Search Data
+3. Sort Data       4. Export Data
+5. Exit
+Your choice: <span class="caret"></span></pre>
+            </div>
+          </div>
+          <div class="card__body">
+            <ul class="tags"><li data-i18n="t.c">C program</li><li data-i18n="t.algo">Algorithms</li></ul>
+            <h3 id="p6" class="card__title">Restaurant Data Explorer</h3>
+            <p class="card__lede" data-i18n="p6.lede">7,369 restaurants, sorted and searched in pure C.</p>
+            <p class="card__desc" data-i18n="p6.desc">A command-line program that loads a CSV of 7,369 restaurants into an array of structs, then lets you display any number of rows, search by column, sort ascending or descending with a hand-written bubble sort, and export the results to a new CSV file. Every input is validated, from row counts to column names.</p>
+            <ul class="stack"><li>C</li><li>Structs</li><li>File I/O</li><li>Bubble Sort</li><li>Linear Search</li><li>CSV</li></ul>
+            <ul class="links">
+              <li><a href="https://github.com/devinawiyani-cahyadi/AAOL-ALGO-FIXX-DEVINA-WIYANI-2902571036" target="_blank" rel="noopener"><span data-i18n="l.code">Source code</span><svg aria-hidden="true"><use href="#i-code"/></svg></a></li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Slang Dictionary (Trie) -->
+        <article class="card" data-cat="c" aria-labelledby="p7">
+          <div class="card__media card__media--code">
+            <div class="term" role="img" aria-label="Excerpt of the C source that inserts a word into a Trie, and the program's main menu">
+              <div class="term__bar"><i></i><i></i><i></i><span>slang_trie.c</span></div>
+<pre class="term__code"><code><b class="k">struct</b> Node {
+    <b class="t">char</b> data;  <b class="t">char</b> ket[<b class="n">2800</b>];
+    <b class="k">struct</b> Node* child[<b class="n">26</b>];
+    <b class="t">int</b> isLeaf;
+};
+<b class="k">for</b> (<b class="t">int</b> i = <b class="n">0</b>; data[i] != <b class="s">'\0'</b>; i++) {
+    <b class="t">int</b> idx = data[i] - <b class="s">'a'</b>;
+    <b class="k">if</b> (!temp->child[idx]) temp->child[idx] = <b class="f">createNode</b>(data[i]);
+    temp = temp->child[idx];
+}</code></pre>
+<pre class="term__out">1. Release a new slang word
+2. Search a slang word
+3. View all slang words starting with a prefix
+4. View all slang words      5. Exit
+Choose menu: <span class="caret"></span></pre>
+            </div>
+          </div>
+          <div class="card__body">
+            <ul class="tags"><li data-i18n="t.c">C program</li><li data-i18n="t.ds">Data Structures</li></ul>
+            <h3 id="p7" class="card__title">Slang Dictionary</h3>
+            <p class="card__lede" data-i18n="p7.lede">A Trie-powered dictionary, written from scratch in C.</p>
+            <p class="card__desc" data-i18n="p7.desc">Release a new slang word with its meaning (or update an existing one), look up any word instantly, list every word that starts with a given prefix, and browse the whole dictionary in alphabetical order. Built on a Trie with dynamic memory and recursive traversal, with input validation on every menu.</p>
+            <ul class="stack"><li>C</li><li>Trie</li><li>Recursion</li><li>malloc</li><li>Prefix Search</li></ul>
+            <ul class="links">
+              <li><a href="https://github.com/devinawiyani-cahyadi/AOL-DS-FIX-DEVINA-WIYANI-2902571036" target="_blank" rel="noopener"><span data-i18n="l.code">Source code</span><svg aria-hidden="true"><use href="#i-code"/></svg></a></li>
+            </ul>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="work__more"><a class="btn btn--line" href="https://github.com/devinawiyani-cahyadi" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-gh"/></svg><span data-i18n="work.more">More on GitHub</span></a></p>
     </div>
   </section>
 
   <!-- ============ CONTACT ============ -->
   <section class="contact" id="contact" aria-labelledby="contact-title">
-    <div class="wrap">
-      <h2 id="contact-title" class="contact__title" data-i18n="contact.title">Have a project, a role or a collab in mind?</h2>
-      <p class="contact__sub" data-i18n="contact.sub">My inbox is open. Say hello, or tell me about the project.</p>
+    <div class="wrap contact__inner">
+      <h2 id="contact-title" class="contact__title" data-i18n="contact.title">Let's create something worth sharing.</h2>
+      <p class="contact__sub" data-i18n="contact.sub">Have an idea, a project or an opportunity in mind? I would love to hear about it.</p>
       <div class="contact__mail">
         <a class="contact__addr" href="mailto:wiyanidevina@gmail.com">wiyanidevina@gmail.com</a>
         <button class="copy" type="button" data-copy="wiyanidevina@gmail.com">
           <svg aria-hidden="true" class="copy__i1"><use href="#i-copy"/></svg>
           <svg aria-hidden="true" class="copy__i2"><use href="#i-check"/></svg>
-          <span class="copy__label" data-i18n="contact.copy">Copy</span>
+          <span class="copy__label" data-i18n="contact.copy">Copy email</span>
         </button>
       </div>
       <ul class="social">
         <li><a href="https://www.instagram.com/devinawiyanii/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-ig"/></svg>@devinawiyanii</a></li>
         <li><a href="https://github.com/devinawiyani-cahyadi" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-gh"/></svg>devinawiyani-cahyadi</a></li>
+        <li><a href="mailto:wiyanidevina@gmail.com"><svg aria-hidden="true"><use href="#i-mail"/></svg>Email</a></li>
       </ul>
     </div>
   </section>
@@ -248,20 +365,23 @@
 <footer class="foot">
   <div class="wrap foot__row">
     <p>© <span id="year">2026</span> Devina Wiyani Cahyadi</p>
-    <p class="edgeprint foot__edge" aria-hidden="true"><span>END OF ROLL</span><span>▸</span><span>15</span></p>
+    <p data-i18n="foot.made">Computer Science · BINUS University · Alam Sutera</p>
     <a href="#top" data-i18n="foot.top">Back to top</a>
   </div>
 </footer>
 
-<dialog class="lightbox" id="lightbox" aria-label="Enlarged frame">
-  <button class="lightbox__close" type="button" data-close aria-label="Close"><svg aria-hidden="true"><use href="#i-close"/></svg></button>
-  <figure>
-    <img alt="" id="lightbox-img">
-    <figcaption id="lightbox-cap"></figcaption>
-  </figure>
+<dialog class="gallery" id="gallery" aria-label="Project gallery">
+  <div class="gallery__top">
+    <p id="gallery-cap" class="gallery__cap"></p>
+    <button class="gallery__btn" type="button" data-close aria-label="Close"><svg aria-hidden="true"><use href="#i-close"/></svg></button>
+  </div>
+  <img id="gallery-img" alt="">
+  <div class="gallery__nav">
+    <button class="gallery__btn" type="button" data-step="-1" aria-label="Previous image"><svg aria-hidden="true"><use href="#i-arrow-l"/></svg></button>
+    <span id="gallery-pos" class="gallery__pos"></span>
+    <button class="gallery__btn" type="button" data-step="1" aria-label="Next image"><svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+  </div>
 </dialog>
-
-<div class="loupe" id="loupe" aria-hidden="true"></div>
 
 <script src="assets/js/main.js" defer></script>
 </body>

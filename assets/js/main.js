@@ -1,177 +1,142 @@
 (() => {
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
-  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const store = {
+    get: k => { try { return localStorage.getItem(k); } catch (_) { return null; } },
+    set: (k, v) => { try { localStorage.setItem(k, v); } catch (_) {} },
+  };
 
   /* ---------------- language ---------------- */
   const ID = {
     "skip": "Langsung ke karya",
-    "nav.work": "Karya", "nav.about": "Tentang", "nav.contact": "Kontak",
-    "hero.line": "Saya membangun aplikasi web, mendesain tampilan yang dipakai orang, dan membuat konten di BINUS.",
-    "hero.cta": "Lihat karya", "hero.mail": "Kirim email", "hero.note": "ini aku!",
+    "nav.about": "Tentang", "nav.work": "Karya", "nav.contact": "Kontak",
+    "hero.line": "Mahasiswi Computer Science sekaligus Content Creator di BINUS University. Jago bahasa C, berpikir lewat struktur data, dan membangun aplikasi web yang tampil secantik cara kerjanya.",
+    "hero.cta": "Lihat karya saya", "hero.talk": "Yuk, ngobrol",
+    "st.creator": "Content Creator @ BINUS", "st.c": "C & Struktur Data",
+    "about.title": "Pola pikir engineer, mata seorang kreator.",
+    "about.p1": "Saya Devina, mahasiswi Computer Science semester 3 di BINUS University. Fondasi saya adalah bahasa C: saya sudah menulis program yang memuat ribuan data ke dalam struct, mengurutkan dan mencarinya dengan algoritma buatan sendiri, serta menyimpan satu kamus utuh di dalam Trie yang saya bangun dari nol.",
+    "about.p2": "Dari sana saya terus naik level: prediksi berbasis machine learning dengan Python, dasbor berbasis database dengan PHP dan MySQL, serta antarmuka yang dirancang di Figma sebelum satu baris kode ditulis. Membuat konten mengajarkan saya bahwa karya yang hebat harus langsung dipahami dalam hitungan detik, dan insting itu saya bawa ke setiap aplikasi yang saya buat.",
+    "s1.t": "Fondasi yang kuat", "s1.d": "Pemrograman C dan struktur data: Trie, struct, rekursi, sorting, searching, dan memori dinamis dengan malloc.",
+    "s2.t": "Membangun full-stack", "s2.d": "Python dan Flask, PHP dan MySQL, JavaScript, serta model machine learning yang mengubah riwayat penjualan menjadi keputusan restock.",
+    "s3.t": "Desain & storytelling", "s3.d": "Prototipe Figma, studi kasus UX, dan kepekaan seorang content creator tentang apa yang membuat orang berhenti dan melihat.",
+    "cr.title": "Content Creator di BINUS University.",
+    "cr.text": "Di luar coding, saya membuat konten untuk BINUS University, mengubah momen-momen kampus menjadi konten yang bikin orang berhenti scroll. Di sinilah saya mengasah hal yang dibutuhkan setiap produk: kejelasan, timing, dan tahu persis sedang bicara dengan siapa.",
     "work.title": "Karya pilihan",
-    "work.intro": "Lima proyek, masing-masing tiga frame, diambil langsung dari situs aslinya. Arahkan kursor ke frame untuk melihat lebih dekat, atau ketuk untuk memperbesar.",
+    "f.all": "Semua", "f.web": "Aplikasi web", "f.c": "C & Struktur Data",
+    "t.web": "Aplikasi web", "t.mobile": "Konsep aplikasi mobile", "t.site": "Website", "t.c": "Program C", "t.algo": "Algoritma", "t.ds": "Struktur Data",
+    "l.app": "Buka aplikasi", "l.video": "Video demo", "l.code": "Kode sumber", "l.live": "Situs live",
+    "l.proto": "Coba prototipe", "l.case": "Studi kasus", "l.figma": "Prototipe Figma", "l.site": "Kunjungi situs",
+    "p1.lede": "Prediksi stok pintar untuk ritel produk segar.",
+    "p1.desc": "Unggah riwayat penjualan toko, lalu FreshRetail memprediksi permintaan setiap produk, merekomendasikan jumlah restock, dan memberi peringatan sebelum rak kosong. Model ensemble LightGBM dan CatBoost-nya, yang dilatih dengan dataset FreshRetailNet-50K, mencapai WAPE 27,55%, mengalahkan hasil terbaik di paper riset dataset tersebut (29,02%). Versi web-nya berjalan sepenuhnya di browser lewat Pyodide.",
+    "p2.lede": "Satu dasbor untuk menjalankan seluruh jaringan coffee shop.",
+    "p2.desc": "Kelola brand, kota, gerai, produk, dan transaksi harian di satu tempat. Setiap tambah, ubah, dan hapus langsung tersimpan ke MySQL, dengan proteksi foreign key yang menjaga data saling terhubung tetap utuh. ID dibuat otomatis, revenue dihitung per transaksi, dan halaman analitik membandingkan brand, gerai, serta kompetitor.",
+    "p3.lede": "Booking janji temu klinik dalam beberapa ketukan.",
+    "p3.desc": "Pasien memilih tanggal dan jam, mengonfirmasi, lalu mendapat tiket medis dengan kode QR, pengingat booking, dan halaman Jadwal Saya untuk kunjungan berikutnya, kemudian memberi rating. Dikerjakan dari wireframe low fidelity sampai prototipe web high fidelity yang benar-benar berfungsi.",
+    "p4.lede": "Mengubah limbah makanan menjadi nilai untuk pertanian.",
+    "p4.desc": "Konsep marketplace yang mempertemukan toko roti, kantin, restoran, dan pasar dengan petani yang membutuhkan bahan kompos terjangkau. Penjual memasang limbah organik per berat dan harga per kilo; petani mencari berdasarkan kategori, jarak, dan rating, lalu memesan, membayar, dan melacak pengiriman. Dirancang di Figma melalui proses design thinking yang lengkap.",
+    "p5.lede": "Butik kacamata, dari Figma menjadi kode.",
+    "p5.desc": "Lima halaman untuk brand kacamata: beranda, koleksi frame, program loyalitas empat tingkat, tentang, dan form pemesanan yang ringkasan serta totalnya langsung berubah saat pengunjung memilih frame, layanan, dan add-on.",
+    "p6.lede": "7.369 restoran, diurutkan dan dicari dengan C murni.",
+    "p6.desc": "Program command-line yang memuat CSV berisi 7.369 restoran ke dalam array struct, lalu bisa menampilkan sejumlah baris, mencari berdasarkan kolom, mengurutkan naik atau turun dengan bubble sort buatan sendiri, dan mengekspor hasilnya ke file CSV baru. Semua input divalidasi, dari jumlah baris sampai nama kolom.",
+    "p7.lede": "Kamus berbasis Trie, ditulis dari nol dengan C.",
+    "p7.desc": "Tambahkan kata slang baru beserta artinya (atau perbarui yang sudah ada), cari kata apa pun secara instan, tampilkan semua kata dengan awalan tertentu, dan jelajahi seluruh kamus secara alfabetis. Dibangun di atas Trie dengan memori dinamis dan traversal rekursif, plus validasi input di setiap menu.",
     "work.more": "Lihat lebih banyak di GitHub",
-    "l.app": "Buka aplikasi", "l.video": "Video demo", "l.code": "Kode sumber", "l.live": "Situs live (MySQL)",
-    "l.static": "Demo di browser", "l.proto": "Coba prototipe", "l.case": "Studi kasus", "l.figma": "Prototipe Figma", "l.site": "Kunjungi situs",
-    "p1.f1": "Dasbor", "p1.f2": "Prediksi vs. aktual, minggu uji", "p1.f3": "Simulasi kebijakan restock",
-    "p1.lede": "Prediksi stok untuk ritel produk segar, berbasis machine learning.",
-    "p1.desc": "Masukkan atau unggah riwayat penjualan toko, lalu FreshRetail memprediksi permintaan tiap produk, merekomendasikan jumlah restock, dan memberi peringatan sebelum stok habis. Model offline-nya, ensemble LightGBM dan CatBoost yang dilatih dengan dataset FreshRetailNet-50K, mencapai WAPE 27,55%, lebih baik dari hasil terbaik di paper asli dataset tersebut (29,02%). Versi web-nya berjalan sepenuhnya di browser lewat Pyodide, tanpa server.",
-    "p2.f1": "Dasbor", "p2.f2": "Analitik bisnis", "p2.f3": "Transaksi (CRUD)",
-    "p2.lede": "Database bisnis untuk jaringan coffee shop, dari master data sampai penjualan harian.",
-    "p2.desc": "Kelola brand, kota, gerai, produk, dan transaksi harian dari satu dasbor. Setiap tambah, ubah, dan hapus langsung tersimpan ke database MySQL, dengan proteksi foreign key supaya data yang saling terhubung tidak rusak. ID dibuat otomatis oleh sistem, revenue dihitung untuk setiap transaksi, dan halaman analitik membandingkan brand, gerai, serta kompetitor. Transaksi bisa diekspor ke CSV.",
-    "p3.f1": "Beranda (high fidelity)", "p3.f2": "Kalender booking", "p3.f3": "Wireframe low fidelity",
-    "p3.lede": "Booking janji temu online untuk klinik wellness di Alam Sutera.",
-    "p3.desc": "Pasien memilih tanggal dan jam di kalender, mengonfirmasi, lalu mendapat tiket medis dengan kode QR, pengingat booking, dan daftar kunjungan di Jadwal Saya, lalu memberi rating pengalamannya. Proyek ini menempuh jalur lengkap, dari wireframe low fidelity sampai prototipe web high fidelity yang benar-benar berfungsi.",
-    "p4.f1": "Halaman studi kasus", "p4.f2": "Layar utama aplikasi", "p4.f3": "Masalah dan solusi",
-    "p4.lede": "Konsep aplikasi marketplace yang mengubah limbah makanan menjadi nilai untuk pertanian.",
-    "p4.desc": "Toko roti, kantin, restoran, dan pasar membuang limbah organik setiap hari, sementara petani membayar mahal untuk pupuk kimia. Waste2Farm mempertemukan keduanya: penghasil limbah menjual limbah kompos per berat dan harga per kilo, dan petani mencari berdasarkan kategori, jarak, dan rating, lalu memesan, membayar, dan melacak pengiriman. Didesain di Figma dengan proses design thinking, dari empathize sampai test, dan disajikan sebagai halaman studi kasus interaktif.",
-    "p5.f1": "Beranda", "p5.f2": "Koleksi frame", "p5.f3": "Form pemesanan",
-    "p5.lede": "Website toko kacamata, didesain di Figma lalu dibangun dengan kode.",
-    "p5.desc": "Lima halaman untuk brand kacamata: beranda, koleksi frame, program loyalitas dengan empat tingkat member, halaman tentang, dan form pemesanan. Saat pengunjung memilih frame, layanan, dan add-on, ringkasan pesanan dan totalnya langsung berubah.",
-    "about.title": "Di antara kode dan kamera",
-    "about.p1": "Saya Devina, mahasiswi Computer Science semester 3 di BINUS University. Di luar kelas, saya bekerja sebagai content creator di BINUS, jadi hari-hari saya berpindah antara code editor dan galeri kamera.",
-    "about.p2": "Dua pekerjaan itu menanyakan hal yang sama: apakah orang di seberang sana paham? Karena itu proyek saya tidak berhenti di “yang penting jalan”. Aplikasi prediksi harus menjelaskan apa yang perlu di-restock, alur booking harus terasa tenang, dan prototipe harus mudah dicoba. Saya senang membawa sebuah ide dari wireframe kasar sampai menjadi sesuatu yang benar-benar bisa dibuka dan dipakai orang.",
-    "about.k1": "Kuliah", "about.v1": "Computer Science, BINUS University",
-    "about.k2": "Angkatan", "about.k3": "Bekerja sebagai", "about.v3": "Content creator di BINUS", "about.k4": "Domisili",
-    "contact.title": "Punya proyek, posisi, atau ide kolaborasi?",
-    "contact.sub": "Inbox saya terbuka. Sapa saja, atau ceritakan proyekmu.",
-    "contact.copy": "Salin", "contact.copied": "Tersalin",
-    "foot.top": "Kembali ke atas",
+    "contact.title": "Yuk, ciptakan sesuatu yang layak dibagikan.",
+    "contact.sub": "Punya ide, proyek, atau kesempatan menarik? Saya senang mendengarnya.",
+    "contact.copy": "Salin email", "contact.copied": "Tersalin!",
+    "foot.made": "Computer Science · BINUS University · Alam Sutera", "foot.top": "Kembali ke atas",
+    "g.of": "dari",
   };
-  const EN = {};
+  const EN = { "contact.copied": "Copied!", "g.of": "of" };
   $$("[data-i18n]").forEach(el => { EN[el.dataset.i18n] = el.textContent; });
-  EN["contact.copied"] = "Copied";
   let lang = "en";
-  const t = k => (lang === "id" ? ID : EN)[k] ?? EN[k] ?? k;
-
+  const t = k => (lang === "id" ? ID[k] : EN[k]) ?? EN[k] ?? k;
   function setLang(next) {
     lang = next;
     document.documentElement.lang = next;
     $$("[data-i18n]").forEach(el => { el.textContent = t(el.dataset.i18n); });
     $$(".lang button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.lang === next)));
-    try { localStorage.setItem("lang", next); } catch (_) {}
+    store.set("lang", next);
   }
-  let saved = null;
-  try { saved = localStorage.getItem("lang"); } catch (_) {}
-  const initial = saved || ((navigator.language || "").toLowerCase().startsWith("id") ? "id" : "en");
-  if (initial !== "en") setLang(initial);
+  const savedLang = store.get("lang") || ((navigator.language || "").toLowerCase().startsWith("id") ? "id" : "en");
+  if (savedLang !== "en") setLang(savedLang);
   $$(".lang button").forEach(b => b.addEventListener("click", () => setLang(b.dataset.lang)));
 
-  /* ---------------- nav: follows the ground beneath it ---------------- */
+  /* ---------------- palette ---------------- */
+  const THEME = { navy: "#0d1b33", sky: "#dbe8f3", blush: "#f6e3e2" };
+  function setPalette(p) {
+    document.documentElement.dataset.palette = p;
+    $$(".palette button").forEach(b => b.setAttribute("aria-checked", String(b.dataset.palette === p)));
+    const m = $('meta[name="theme-color"]'); if (m) m.content = THEME[p];
+    store.set("palette", p);
+  }
+  setPalette(document.documentElement.dataset.palette || "navy");
+  $$(".palette button").forEach(b => b.addEventListener("click", () => setPalette(b.dataset.palette)));
+
+  /* ---------------- nav ---------------- */
   const nav = $("#nav");
-  const hero = $(".hero");
-  const paper = $$("[data-theme='paper']");
   const sections = $$("main section[id]");
-  const navLinks = $$(".nav__links a");
+  const links = $$(".nav__links a");
   function onScroll() {
-    const y = nav.offsetHeight / 2;
-    const overPaper = paper.some(s => { const r = s.getBoundingClientRect(); return r.top <= y && r.bottom >= y; });
-    const pastHero = hero.getBoundingClientRect().bottom < nav.offsetHeight + 8;
-    nav.classList.toggle("is-paper", overPaper);
-    nav.classList.toggle("is-solid", pastHero && !overPaper);
-    let current = null;
-    sections.forEach(s => { if (s.getBoundingClientRect().top <= innerHeight * .4) current = s.id; });
-    navLinks.forEach(a => a.setAttribute("aria-current", String(a.getAttribute("href") === "#" + current)));
+    nav.classList.toggle("is-scrolled", scrollY > 24);
+    let cur = null;
+    sections.forEach(s => { if (s.getBoundingClientRect().top <= innerHeight * .4) cur = s.id; });
+    links.forEach(a => a.setAttribute("aria-current", String(a.getAttribute("href") === "#" + cur)));
   }
   addEventListener("scroll", onScroll, { passive: true });
-  addEventListener("resize", onScroll);
   onScroll();
 
-  /* ---------------- film: edge print + grease-pencil loop ---------------- */
-  const LOOP = "M 52 160 C 30 88 130 26 268 22 C 420 18 530 64 546 148 C 562 236 448 300 290 304 C 140 308 36 262 30 176 C 26 118 70 70 150 46 C 172 40 196 36 214 34";
-  $$(".strip").forEach(strip => {
-    const roll = strip.dataset.roll;
-    let n = parseInt(strip.dataset.start, 10) || 1;
-    $$(".frame", strip).forEach((f, i) => {
-      f.dataset.edge = (i === 0 ? roll + "   " : "") + "▸ " + n + "   " + n + "A";
-      f.setAttribute("aria-label", (lang === "id" ? "Perbesar: " : "Enlarge: ") + $("img", f).alt);
-      n++;
-    });
-    const first = $(".frame", strip);
-    const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
-    svg.setAttribute("class", "mark");
-    svg.setAttribute("viewBox", "0 0 576 330");
-    svg.setAttribute("preserveAspectRatio", "none");
-    svg.setAttribute("aria-hidden", "true");
-    const p = document.createElementNS("http://www.w3.org/2000/svg", "path");
-    p.setAttribute("d", LOOP);
-    svg.appendChild(p);
-    first.appendChild(svg);
-  });
-
-  // dash length must be measured after layout, in screen pixels (non-scaling stroke)
-  function measureLoops() {
-    $$(".mark path").forEach(p => {
-      const svg = p.ownerSVGElement;
-      const sx = svg.clientWidth / 576, sy = svg.clientHeight / 330;
-      const len = p.getTotalLength() * Math.max(sx, sy) * 1.05;
-      p.style.setProperty("--len", Math.ceil(len));
-    });
-  }
-  measureLoops();
-  addEventListener("resize", measureLoops);
-
-  if ("IntersectionObserver" in window && !reduce) {
-    const io = new IntersectionObserver(entries => {
-      entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add("is-marked"); io.unobserve(e.target); } });
-    }, { threshold: .6 });
-    $$(".strip").forEach(s => io.observe(s));
-  } else {
-    $$(".strip").forEach(s => s.classList.add("is-marked"));
-  }
-
-  /* ---------------- loupe (fine pointers only) ---------------- */
-  const loupe = $("#loupe");
-  const ZOOM = 2.6;
-  if (matchMedia("(hover: hover) and (pointer: fine)").matches) {
-    $$(".frame").forEach(f => {
-      const img = $("img", f);
-      f.addEventListener("pointerenter", () => {
-        loupe.style.backgroundImage = `url("${img.currentSrc || img.src}")`;
-        loupe.classList.add("is-on");
-      });
-      f.addEventListener("pointerleave", () => loupe.classList.remove("is-on"));
-      f.addEventListener("pointermove", e => {
-        const r = img.getBoundingClientRect();
-        const x = Math.min(Math.max(e.clientX - r.left, 0), r.width);
-        const y = Math.min(Math.max(e.clientY - r.top, 0), r.height);
-        const half = loupe.offsetWidth / 2;
-        loupe.style.left = e.clientX + "px";
-        loupe.style.top = e.clientY + "px";
-        loupe.style.backgroundSize = `${r.width * ZOOM}px ${r.height * ZOOM}px`;
-        loupe.style.backgroundPosition = `${half - x * ZOOM}px ${half - y * ZOOM}px`;
-      });
-    });
-    addEventListener("scroll", () => loupe.classList.remove("is-on"), { passive: true });
-  }
-
-  /* ---------------- lightbox ---------------- */
-  const box = $("#lightbox");
-  const boxImg = $("#lightbox-img");
-  const boxCap = $("#lightbox-cap");
-  $$(".frame").forEach(f => f.addEventListener("click", () => {
-    const img = $("img", f);
-    boxImg.src = f.dataset.full || img.src;
-    boxImg.alt = img.alt;
-    const title = $(".roll__title", f.closest(".roll")).textContent;
-    boxCap.textContent = `${title} · ${$(".frame__cap", f).textContent}`;
-    loupe.classList.remove("is-on");
-    if (typeof box.showModal === "function") box.showModal(); else window.open(boxImg.src, "_blank");
+  /* ---------------- filters ---------------- */
+  const grid = $(".grid");
+  $$(".filters button").forEach(btn => btn.addEventListener("click", () => {
+    const f = btn.dataset.filter;
+    $$(".filters button").forEach(b => b.setAttribute("aria-pressed", String(b === btn)));
+    grid.classList.toggle("is-filtered", f !== "all");
+    $$(".card", grid).forEach(c => { c.hidden = f !== "all" && !c.dataset.cat.split(" ").includes(f); });
   }));
-  box.addEventListener("click", e => { if (e.target === box || e.target.closest("[data-close]")) box.close(); });
+
+  /* ---------------- gallery ---------------- */
+  const G = {
+    freshretail: [["freshretail-1", "Dashboard", "Dasbor"], ["freshretail-2", "Forecast vs. actual, test week", "Prediksi vs. aktual, minggu uji"], ["freshretail-3", "Restock policy simulation", "Simulasi kebijakan restock"]],
+    coffee: [["coffee-1", "Dashboard", "Dasbor"], ["coffee-2", "Business analytics", "Analitik bisnis"], ["coffee-3", "Transactions", "Transaksi"]],
+    myayoda: [["myayoda-1", "Home, high fidelity", "Beranda, high fidelity"], ["myayoda-2", "Booking calendar", "Kalender booking"], ["myayoda-3", "Low-fidelity wireframe", "Wireframe low fidelity"]],
+    waste2farm: [["waste2farm-1", "Case study page", "Halaman studi kasus"], ["waste2farm-2", "Key app screens", "Layar utama aplikasi"], ["waste2farm-3", "Problem and solution", "Masalah dan solusi"]],
+    envision: [["envision-1", "Home", "Beranda"], ["envision-2", "Frame collection", "Koleksi frame"], ["envision-3", "Order form", "Form pemesanan"]],
+  };
+  const dlg = $("#gallery"), gImg = $("#gallery-img"), gCap = $("#gallery-cap"), gPos = $("#gallery-pos");
+  let set = null, idx = 0, title = "";
+  function show() {
+    const [file, en, id] = set[idx];
+    gImg.src = `assets/img/${file}.webp`;
+    gImg.alt = `${title}: ${lang === "id" ? id : en}`;
+    gCap.textContent = `${title} · ${lang === "id" ? id : en}`;
+    gPos.textContent = `${idx + 1} ${t("g.of")} ${set.length}`;
+  }
+  $$("[data-gallery]").forEach(b => b.addEventListener("click", () => {
+    set = G[b.dataset.gallery]; idx = 0;
+    title = $(".card__title", b.closest(".card")).textContent;
+    show();
+    if (typeof dlg.showModal === "function") dlg.showModal(); else window.open(gImg.src, "_blank");
+  }));
+  dlg.addEventListener("click", e => {
+    if (e.target === dlg || e.target.closest("[data-close]")) return dlg.close();
+    const s = e.target.closest("[data-step]");
+    if (s) { idx = (idx + Number(s.dataset.step) + set.length) % set.length; show(); }
+  });
+  dlg.addEventListener("keydown", e => {
+    if (e.key === "ArrowRight" || e.key === "ArrowLeft") {
+      idx = (idx + (e.key === "ArrowRight" ? 1 : -1) + set.length) % set.length; show();
+    }
+  });
 
   /* ---------------- copy email ---------------- */
   $$("[data-copy]").forEach(btn => btn.addEventListener("click", async () => {
     const label = $(".copy__label", btn);
     try {
       await navigator.clipboard.writeText(btn.dataset.copy);
-      btn.classList.add("is-done");
-      label.textContent = t("contact.copied");
+      btn.classList.add("is-done"); label.textContent = t("contact.copied");
       setTimeout(() => { btn.classList.remove("is-done"); label.textContent = t("contact.copy"); }, 2200);
-    } catch (_) {
-      location.href = "mailto:" + btn.dataset.copy;
-    }
+    } catch (_) { location.href = "mailto:" + btn.dataset.copy; }
   }));
 
   $("#year").textContent = new Date().getFullYear();
